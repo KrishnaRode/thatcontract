@@ -1,0 +1,413 @@
+{
+  "id": "demo_employment",
+  "fileName": "employment_contract.txt",
+  "contractType": "Employment Contract",
+  "pageCount": 1,
+  "createdAt": "2026-06-26T18:09:17.668811+00:00",
+  "model": "llama3.2:3b",
+  "health": "attention",
+  "summary": "This Employment Contract is a legally binding agreement between Acme Technologies Private Limited and Mr. Rohan Mehta. It covers essential terms such as appointment, commencement, compensation, working hours, notice period, termination, confidentiality, intellectual property, non-compete, and jurisdiction. The contract has a balanced tone, with provisions for both the employee's rights and the company's interests. The Employee is expected to maintain confidentiality and assign intellectual property rights to the Company. The contract also includes penalties for breach of obligations.",
+  "readingTimeMin": 3,
+  "counts": {
+    "clauses": 12,
+    "risks": 5,
+    "opportunities": 6,
+    "money": 4,
+    "deadlines": 6
+  },
+  "clauses": [
+    {
+      "id": "c_ec75e183b1",
+      "category": "Miscellaneous",
+      "title": "EMPLOYMENT AGREEMENT",
+      "originalText": "This Employment Agreement (\"Agreement\") is made on the 1st day of April, 2025, between Acme Technologies Private Limited, a company incorporated under the laws of India having its registered office at 4th Floor, Tower B, Cyber Park, Bengaluru (\"Company\" or \"Employer\"), and Mr. Rohan Mehta, residing at 22 Lake View Road, Pune (\"Employee\").",
+      "plainExplanation": "This clause is a formal introduction to the employment contract, stating the names of the parties involved and their addresses. It's a standard practice in contracts to clearly identify the employer and employee. This helps prevent confusion or disputes later on.",
+      "whyExists": "to establish the identity of the parties involved and provide a clear record of the agreement",
+      "whatItMeans": "for the reader, it means that Mr. Rohan Mehta is being employed by Acme Technologies Private Limited, and the contract outlines their terms and conditions.",
+      "exampleScenario": "If you're reading this contract, you might be wondering what kind of work you'll be doing or how much you'll be paid.",
+      "potentialRisk": "",
+      "negotiationSuggestion": "You could ask for clarification on your job responsibilities or compensation package in the next section of the contract.",
+      "ifIgnored": "If overlooked, you might be surprised by how this part of the agreement plays out later.",
+      "relatedClauseIds": [
+        "c_8398f3b54b",
+        "c_fb018db50f"
+      ],
+      "riskLevel": "standard",
+      "confidence": 0.45,
+      "source": "hybrid"
+    },
+    {
+      "id": "c_0bb76a796d",
+      "category": "Assignment",
+      "title": "1. APPOINTMENT AND DESIGNATION",
+      "originalText": "The Company hereby appoints the Employee to the position of Senior Software Engineer. The Employee shall report to the Engineering Manager and shall perform such duties as are customary for this role and as may reasonably be assigned by the Company from time to time.",
+      "plainExplanation": "This clause states that the employee has been assigned a specific job title and is expected to perform duties as usual, with some flexibility to adjust their tasks based on the company's needs.",
+      "whyExists": "This type of clause exists to clearly define the employee's role and responsibilities, ensuring everyone involved understands what is expected.",
+      "whatItMeans": "For the employee, this means they will be working in a specific position with certain duties, while for the company, it ensures that the employee knows their job expectations.",
+      "exampleScenario": "Imagine an employee being hired as a Senior Software Engineer and needing to adapt to new projects or technologies assigned by the company.",
+      "potentialRisk": "The main thing to be aware of is that if the employee doesn't understand their role clearly, they might struggle with their work or feel uncertain about their responsibilities.",
+      "negotiationSuggestion": "They could ask for a more detailed job description or regular check-ins with their manager to ensure they're meeting expectations.",
+      "ifIgnored": "If overlooked, you might be surprised by how this part of the agreement plays out later.",
+      "relatedClauseIds": [],
+      "riskLevel": "standard",
+      "confidence": 0.67,
+      "source": "hybrid"
+    },
+    {
+      "id": "c_e95f9cf988",
+      "category": "Termination",
+      "title": "2. COMMENCEMENT AND PROBATION",
+      "originalText": "The Employee's employment shall commence on 15th April, 2025. The Employee shall be on probation for a period of six (6) months, during which either party may terminate this Agreement by giving fifteen (15) days written notice.",
+      "plainExplanation": "This clause sets the start date of employment and introduces a probation period. During this time, either party can terminate the contract with written notice.",
+      "whyExists": "Probation periods are common in employment contracts to give both parties time to assess each other's performance and decide whether the relationship is working out.",
+      "whatItMeans": "For the employee, it means they'll be under a temporary evaluation period where they can be let go with short notice if things don't work out. For the employer, it allows them to assess the employee's fit without making a long-term commitment.",
+      "exampleScenario": "If an employee starts on April 15th, 2025, and their probation ends after six months, they could leave the job with two weeks' notice if they're not happy with the role.",
+      "potentialRisk": "",
+      "negotiationSuggestion": "You could ask for a review of the probation period's conditions or the notice period to ensure it aligns with your needs and expectations.",
+      "ifIgnored": "If overlooked, you might be surprised by how this part of the agreement plays out later.",
+      "relatedClauseIds": [],
+      "riskLevel": "standard",
+      "confidence": 0.85,
+      "source": "hybrid"
+    },
+    {
+      "id": "c_8270007041",
+      "category": "Salary",
+      "title": "3. COMPENSATION",
+      "originalText": "The Company shall pay the Employee a gross annual salary (CTC) of Rs. 24,00,000 (Rupees Twenty Four Lakh) per annum, payable in twelve equal monthly installments of Rs. 2,00,000 per month, subject to applicable tax deductions at source. The Employee shall also be eligible for a performance bonus of up to Rs. 3,00,000 per year at the sole discretion of the Company.",
+      "plainExplanation": "This clause outlines the employee's annual salary and any additional bonus they may receive. The salary is paid in monthly installments, with taxes deducted at source. The performance bonus is a separate amount that can be earned by the employee, but its amount is not guaranteed.",
+      "whyExists": "This kind of clause exists to ensure clarity on compensation terms and to provide flexibility for bonuses or incentives.",
+      "whatItMeans": "For the employee, this means they will receive a set salary each month, with some variation due to taxes. The performance bonus could be an additional source of income, but it's not guaranteed.",
+      "exampleScenario": "If the employee works for 12 months and meets certain performance goals, they may earn the full Rs. 3,00,000 performance bonus.",
+      "potentialRisk": "The main thing to be aware of is that the performance bonus amount is not guaranteed, which could affect the employee's overall income.",
+      "negotiationSuggestion": "They could ask for a clearer definition of what constitutes 'good' performance or more specific details about how the bonus will be calculated.",
+      "ifIgnored": "If overlooked, the employee may not receive the full amount of their salary or bonus, leading to financial uncertainty.",
+      "relatedClauseIds": [
+        "c_5ba0d09a14"
+      ],
+      "riskLevel": "standard",
+      "confidence": 0.98,
+      "source": "hybrid"
+    },
+    {
+      "id": "c_8398f3b54b",
+      "category": "Miscellaneous",
+      "title": "4. WORKING HOURS",
+      "originalText": "The Employee shall work five days a week. Normal working hours shall be from 9:30 AM to 6:30 PM, with such flexibility as the role demands.",
+      "plainExplanation": "This clause sets the standard work schedule and hours for the employee, allowing for flexibility based on the role's demands.",
+      "whyExists": "This kind of clause exists to establish a routine and ensure the employee understands their expected working hours.",
+      "whatItMeans": "For the employee, this means they can expect to work five days a week, with specific hours that may vary depending on the job requirements.",
+      "exampleScenario": "If the role involves managing a team during regular business hours, but also requires occasional evening or weekend work, this clause would apply.",
+      "potentialRisk": "The main thing to be aware of is that deviating from these hours without permission could impact the employee's work-life balance and overall job satisfaction.",
+      "negotiationSuggestion": "They could ask for clarification on how flexibility will be implemented and what types of situations will require overtime or adjusted hours.",
+      "ifIgnored": "If overlooked, this clause might lead to confusion about expected working hours, potentially affecting the employee's productivity and work performance.",
+      "relatedClauseIds": [
+        "c_ec75e183b1",
+        "c_fb018db50f"
+      ],
+      "riskLevel": "standard",
+      "confidence": 0.45,
+      "source": "hybrid"
+    },
+    {
+      "id": "c_5ba0d09a14",
+      "category": "Salary",
+      "title": "5. NOTICE PERIOD AND TERMINATION",
+      "originalText": "After confirmation, either party may terminate this Agreement by giving ninety (90) days prior written notice or salary in lieu thereof. Notwithstanding the foregoing, the Company may terminate the Employee's services at any time without notice in the event of misconduct, breach of this Agreement, or unsatisfactory performance, as determined by the Company at its sole discretion.",
+      "plainExplanation": "This clause explains how the employment contract can be terminated. The employee or company can end the agreement with 90 days' notice, but the company has more flexibility to terminate the employee's services without notice in certain situations.",
+      "whyExists": "This type of clause exists to balance the interests of both parties and provide a framework for terminating the employment contract.",
+      "whatItMeans": "For the reader, this means that if they're an employee, they need to give the company 90 days' written notice to leave their job. If they don't meet certain performance or conduct standards, the company can fire them without notice.",
+      "exampleScenario": "If an employee is unhappy with their role and wants to leave, they would need to provide the company with 90 days' written notice. However, if the employee consistently misses deadlines or behaves unprofessionally, the company might terminate their services immediately.",
+      "potentialRisk": "The main thing to be aware of is that the company has more power to terminate the employee's services without notice in certain situations, which could affect the employee's job security and benefits.",
+      "negotiationSuggestion": "They could ask for a clearer definition of what constitutes 'unsatisfactory performance' or more specific guidelines on how misconduct will be addressed.",
+      "ifIgnored": "If overlooked, you might be surprised by how this part of the agreement plays out later.",
+      "relatedClauseIds": [
+        "c_8270007041"
+      ],
+      "riskLevel": "review",
+      "confidence": 0.85,
+      "source": "hybrid"
+    },
+    {
+      "id": "c_e65533bda3",
+      "category": "Confidentiality",
+      "title": "6. CONFIDENTIALITY",
+      "originalText": "The Employee shall keep confidential all proprietary information, trade secrets, customer lists, and business plans of the Company. This confidentiality obligation shall survive the termination of this Agreement and shall continue in perpetuity.",
+      "plainExplanation": "This clause means the employee promises not to share confidential information about the company, such as customer lists or business plans. This is to protect the company's secrets and keep them safe.",
+      "whyExists": "This kind of clause exists because companies often have sensitive information they want to keep private, like trade secrets or customer data.",
+      "whatItMeans": "For you, this means you can't share any confidential info about your new job with anyone outside the company.",
+      "exampleScenario": "Imagine you're working on a project and you see some confidential numbers. You wouldn't be allowed to share those with friends or family.",
+      "potentialRisk": "If you break this promise, it could hurt your reputation and relationships with the company.",
+      "negotiationSuggestion": "You could ask if there's any specific information that's not considered confidential, like general industry trends.",
+      "ifIgnored": "If overlooked, you might be surprised by how this part of the agreement plays out later.",
+      "relatedClauseIds": [],
+      "riskLevel": "standard",
+      "confidence": 0.98,
+      "source": "hybrid"
+    },
+    {
+      "id": "c_7909a2ab92",
+      "category": "Intellectual Property",
+      "title": "7. INTELLECTUAL PROPERTY",
+      "originalText": "The Employee agrees that any and all inventions, designs, code, works, and intellectual property created by the Employee during the course of employment, whether or not during working hours, shall be the sole and exclusive property of the Company. The Employee hereby assigns all such rights to the Company and waives all moral rights therein.",
+      "plainExplanation": "This clause means that any creative work you make while working for the company belongs to them, and you give up your rights to it. This is a common practice in employment contracts to protect the company's interests.",
+      "whyExists": "This kind of clause exists to ensure the company has control over any intellectual property created by employees during their employment.",
+      "whatItMeans": "For you, this means that if you come up with an idea or create something new while working for the company, they own it and can use it as they see fit.",
+      "exampleScenario": "Imagine you're a software engineer working for a company. You spend your lunch break designing a new app feature in your free time. This clause would mean that the company owns the rights to that app feature.",
+      "potentialRisk": "If you don't understand this clause, you might not realize that your creative work is being owned by the company.",
+      "negotiationSuggestion": "You could ask for clarification on what kind of intellectual property is covered under this clause and what kinds of projects it applies to.",
+      "ifIgnored": "If overlooked, you might be surprised by how this part of the agreement plays out later.",
+      "relatedClauseIds": [],
+      "riskLevel": "review",
+      "confidence": 0.98,
+      "source": "hybrid"
+    },
+    {
+      "id": "c_8329c2feb7",
+      "category": "Non-compete",
+      "title": "8. NON-COMPETE AND NON-SOLICITATION",
+      "originalText": "During the term of employment and for a period of two (2) years following termination, the Employee shall not, directly or indirectly, engage in or be employed by any competing business anywhere in India. The Employee shall further not solicit any employees or customers of the Company for a period of twelve (12) months after leaving.",
+      "plainExplanation": "This clause prevents you from working for a competing business in India for two years after leaving your job, and also prohibits you from recruiting or selling to the company's customers for another year.",
+      "whyExists": "This type of non-compete clause is common because it helps protect the employer's investments and customer relationships.",
+      "whatItMeans": "You must not start a new business that competes with your current employer, nor can you try to hire or sell to the company's customers after leaving.",
+      "exampleScenario": "If you're an employee at a tech startup in India, this clause might prevent you from starting a similar tech company for two years after leaving.",
+      "potentialRisk": "You could be sued by your former employer if you violate this clause and start working for a competing business or try to recruit their customers.",
+      "negotiationSuggestion": "You could ask your employer if there's flexibility in the non-compete period, especially if you have other job opportunities lined up.",
+      "ifIgnored": "If you ignore this clause and start working for a competing business, you might face legal action from your former employer.",
+      "relatedClauseIds": [],
+      "riskLevel": "review",
+      "confidence": 0.85,
+      "source": "hybrid"
+    },
+    {
+      "id": "c_cc1cde96cb",
+      "category": "Liability",
+      "title": "9. NON-DISCLOSURE PENALTY",
+      "originalText": "In the event of any breach of the confidentiality or non-compete obligations, the Employee shall be liable to pay liquidated damages of Rs. 10,00,000 to the Company, in addition to any other remedies available at law.",
+      "plainExplanation": "This clause states that if the employee breaks their promise not to share confidential information or compete with the company after leaving, they have to pay a fixed amount of Rs. 10,00,000 as a penalty, in addition to any other consequences they might face.",
+      "whyExists": "This kind of clause exists to protect the company's interests and prevent the employee from using their knowledge for personal gain after leaving.",
+      "whatItMeans": "For the reader, this means that if they're an employee, they should be careful not to share confidential information or work for a competitor during or after their employment.",
+      "exampleScenario": "If an employee quits to start their own business and then tries to hire employees from their previous company, they might face this kind of penalty.",
+      "potentialRisk": "The main thing to be aware of is that breaking these promises can lead to financial penalties.",
+      "negotiationSuggestion": "They could ask for a more flexible penalty structure or clearer guidelines on what constitutes a breach.",
+      "ifIgnored": "If overlooked, you might be surprised by how this part of the agreement plays out later.",
+      "relatedClauseIds": [],
+      "riskLevel": "review",
+      "confidence": 0.98,
+      "source": "hybrid"
+    },
+    {
+      "id": "c_43aa589b34",
+      "category": "Jurisdiction",
+      "title": "10. GOVERNING LAW AND JURISDICTION",
+      "originalText": "This Agreement shall be governed by and construed in accordance with the laws of India. The courts at Bengaluru shall have exclusive jurisdiction over any disputes arising out of this Agreement.",
+      "plainExplanation": "This clause states that any disputes related to the employment contract will be resolved by courts in Bengaluru, India. It means that if you or your employer have a disagreement about the terms of the contract, you'll need to take it to a court in Bengaluru.",
+      "whyExists": "This type of jurisdiction clause is common in contracts to specify which laws and courts will apply in case of disputes.",
+      "whatItMeans": "For you as an employee, this means that if you have a complaint or issue with your employer, you'll need to take it to a court in Bengaluru. For your employer, it means they're agreeing to resolve any disputes in the same way.",
+      "exampleScenario": "Imagine you're unhappy with your salary and want to discuss it with your employer. If this clause is included in your contract, you'd need to take the issue to a court in Bengaluru rather than talking to HR or a mediator.",
+      "potentialRisk": "The main thing to be aware of is that if you don't understand the laws in Bengaluru or feel uncomfortable taking a dispute there, it could cause more problems.",
+      "negotiationSuggestion": "You could ask your employer to include a clause specifying which court or jurisdiction they prefer for resolving disputes.",
+      "ifIgnored": "If overlooked, you might be surprised by how this part of the agreement plays out later.",
+      "relatedClauseIds": [],
+      "riskLevel": "review",
+      "confidence": 0.98,
+      "source": "hybrid"
+    },
+    {
+      "id": "c_fb018db50f",
+      "category": "Miscellaneous",
+      "title": "11. ENTIRE AGREEMENT",
+      "originalText": "This Agreement constitutes the entire understanding between the parties and supersedes all prior discussions, representations, and agreements.\n\nIN WITNESS WHEREOF, the parties have executed this Agreement on the date first written above.\n\nFor Acme Technologies Private Limited                Employee\n_______________________                              _______________________\nAuthorized Signatory                                  Rohan Mehta",
+      "plainExplanation": "This clause states that the agreement between you and your employer is the final and complete understanding of their terms, replacing any previous discussions or agreements.",
+      "whyExists": "This type of clause exists to prevent misunderstandings by clearly stating that the current agreement supersedes all prior conversations or agreements.",
+      "whatItMeans": "For you as an employee, it means that if there's a dispute about what was agreed upon, this clause can be used to prove that the current agreement is the final and binding one.",
+      "exampleScenario": "Imagine you had a conversation with your employer about your salary before signing this contract. This clause would ensure that any discussion or agreement made after signing this contract takes precedence over the previous conversation.",
+      "potentialRisk": "If overlooked, it could lead to disputes or misunderstandings down the line if there's a need to revisit or clarify certain terms.",
+      "negotiationSuggestion": "You could ask your employer to provide a clear summary of any prior discussions or agreements before signing this contract.",
+      "ifIgnored": "If overlooked, you might be surprised by how this part of the agreement plays out later.",
+      "relatedClauseIds": [
+        "c_ec75e183b1",
+        "c_8398f3b54b"
+      ],
+      "riskLevel": "standard",
+      "confidence": 0.45,
+      "source": "hybrid"
+    }
+  ],
+  "risks": [
+    {
+      "id": "r_732703a36e",
+      "title": "Termination may be one-sided",
+      "severity": "review",
+      "category": "Termination",
+      "plainEnglish": "This clause means that either party can end the contract, but the Company has more power to do so under certain circumstances.",
+      "whyItMatters": "It's worth noting because it shows how the contract is structured and who has more control over termination.",
+      "example": "If the Employee does something wrong or isn't doing their job well, the Company can fire them without notice.",
+      "negotiationIdea": "You could discuss with your employer whether there are any specific behaviors or performance issues that would trigger early termination, and what kind of support or training they'd be willing to provide to help improve those areas.",
+      "saferWording": "Instead of saying 'without notice', the Company could say 'with reasonable notice' to give the Employee more time to adjust.",
+      "clauseId": "c_5ba0d09a14"
+    },
+    {
+      "id": "r_5d5f33215a",
+      "title": "Broad IP assignment",
+      "severity": "review",
+      "category": "Intellectual Property",
+      "plainEnglish": "This clause says that anything the employee creates during work hours (or outside of work hours) belongs to the company, and the employee gives up their rights to it.",
+      "whyItMatters": "It's worth noting because it affects how intellectual property is handled in the workplace.",
+      "example": "If an employee comes up with a new idea for a product while working from home, this clause would say that the company owns that idea.",
+      "negotiationIdea": "Discussing what types of work are covered by this clause and whether there should be exceptions for personal projects or side hustles could be helpful.",
+      "saferWording": "Instead of saying 'sole and exclusive property', it could say 'the Company has the right to use, license, and distribute' to give the employee some more control over their creations.",
+      "clauseId": "c_7909a2ab92"
+    },
+    {
+      "id": "r_c79e11d1c1",
+      "title": "Non-compete restriction",
+      "severity": "review",
+      "category": "Non-compete",
+      "plainEnglish": "A non-compete restriction means the Employee cannot work for a competitor or start their own business within a certain time frame after leaving the company.",
+      "whyItMatters": "This clause is worth noting because it can limit the Employee's future job opportunities and may be seen as restrictive.",
+      "example": "If an employee leaves to join a new company, they might not be able to work for another company in the same industry for a certain period.",
+      "negotiationIdea": "Discuss with the employer how long the non-compete restriction should last and what industries or roles are excluded from it.",
+      "saferWording": "Instead of 'non-compete', consider using 'post-employment restrictions' to make the language less restrictive.",
+      "clauseId": "c_cc1cde96cb"
+    },
+    {
+      "id": "r_b7c0fdfec3",
+      "title": "Penalty or late charge",
+      "severity": "review",
+      "category": "Penalty",
+      "plainEnglish": "A penalty or late charge is a fixed amount that will be paid if certain conditions are not met.",
+      "whyItMatters": "This clause might be worth looking at because it could impact how much the employee has to pay if they break their promises.",
+      "example": "If an employee breaks their promise not to share confidential information, they have to pay Rs. 10,00,000 plus other penalties.",
+      "negotiationIdea": "It might be helpful to discuss what specific conditions would trigger this penalty and whether it's fair or reasonable.",
+      "saferWording": "Instead of 'penalty', the company could say 'additional payment' to make it sound less strict.",
+      "clauseId": "c_cc1cde96cb"
+    },
+    {
+      "id": "r_26a3a96b04",
+      "title": "Disputes go to a distant jurisdiction",
+      "severity": "review",
+      "category": "Jurisdiction",
+      "plainEnglish": "This contract says that if there's a dispute, it will be decided by courts in Bengaluru, India.",
+      "whyItMatters": "It means that the parties involved might not get to decide what happens next if they disagree about something.",
+      "example": "If you and your employer can't agree on something, the court in Bengaluru will make a decision for you.",
+      "negotiationIdea": "You could discuss with your employer whether having courts in Bengaluru decide disputes is fair or not.",
+      "saferWording": "Instead of 'exclusive jurisdiction', it might be clearer to say 'the courts at Bengaluru have the final say'.",
+      "clauseId": "c_43aa589b34"
+    }
+  ],
+  "money": [
+    {
+      "type": "Salary",
+      "amount": "24,00,000",
+      "currency": "INR",
+      "frequency": "per year",
+      "clauseRef": "c_8270007041",
+      "id": "m_fcfacc5bd8",
+      "riskLevel": "standard",
+      "plainEnglish": "This employment contract specifies that the employee will receive a yearly salary of 24,00,000 INR."
+    },
+    {
+      "type": "Amount",
+      "amount": "2,00,000",
+      "currency": "INR",
+      "frequency": "per year",
+      "clauseRef": "c_8270007041",
+      "id": "m_65a5ab8bf0",
+      "riskLevel": "standard",
+      "plainEnglish": "This contract specifies that an employee will receive a salary of 2,00,000 INR per year."
+    },
+    {
+      "type": "Bonus",
+      "amount": "3,00,000",
+      "currency": "INR",
+      "frequency": "per year",
+      "clauseRef": "c_8270007041",
+      "id": "m_4d1cbb77db",
+      "riskLevel": "standard",
+      "plainEnglish": "This contract specifies a one-time bonus of 3,00,000 INR paid annually."
+    },
+    {
+      "type": "Amount",
+      "amount": "10,00,000",
+      "currency": "INR",
+      "frequency": "",
+      "clauseRef": "c_cc1cde96cb",
+      "id": "m_097d7e3127",
+      "riskLevel": "review",
+      "plainEnglish": "The term refers to a specific amount of money, 10,00,000 INR, that is paid as part of the employment contract."
+    }
+  ],
+  "deadlines": [
+    {
+      "type": "Probation",
+      "label": "six (6) months",
+      "when": "six (6) months",
+      "clauseRef": "c_e95f9cf988",
+      "id": "d_a01ad15a4c",
+      "plainEnglish": "The employment contract has a probation period of six months."
+    },
+    {
+      "type": "Notice Period",
+      "label": "fifteen (15) days",
+      "when": "fifteen (15) days",
+      "clauseRef": "c_e95f9cf988",
+      "id": "d_82076d1f3c",
+      "plainEnglish": "The employer must give the employee 15 days' notice before the contract ends."
+    },
+    {
+      "type": "Duration",
+      "label": "five days",
+      "when": "five days",
+      "clauseRef": "c_8398f3b54b",
+      "id": "d_c1eea0caf2",
+      "plainEnglish": "The contract term is five days long."
+    },
+    {
+      "type": "Notice Period",
+      "label": "ninety (90) days",
+      "when": "ninety (90) days",
+      "clauseRef": "c_5ba0d09a14",
+      "id": "d_ada5f96014",
+      "plainEnglish": "The contract requires a 90-day notice period before either party can terminate the employment agreement."
+    },
+    {
+      "type": "Term",
+      "label": "two (2) years",
+      "when": "two (2) years",
+      "clauseRef": "c_8329c2feb7",
+      "id": "d_32890a23be",
+      "plainEnglish": "The contract term is two years long."
+    },
+    {
+      "type": "Duration",
+      "label": "twelve (12) months",
+      "when": "twelve (12) months",
+      "clauseRef": "c_8329c2feb7",
+      "id": "d_bddb65a8a9",
+      "plainEnglish": "The contract term is twelve (12) months."
+    }
+  ],
+  "missingClauses": [
+    {
+      "category": "Notice Period",
+      "label": "Notice Period",
+      "whyExpected": "Defines how much warning either party must give before leaving."
+    }
+  ],
+  "thingsWorthDiscussing": [
+    "Can we discuss the implications of a one-sided termination clause?",
+    "How does the broad IP assignment clause affect our ownership rights?",
+    "What are the specific restrictions on non-compete and non-solicitation during the two-year post-termination period?",
+    "Is there room for negotiation on the liquidated damages amount in section 9?",
+    "Can we explore alternative dispute resolution options beyond the jurisdiction specified in section 10?"
+  ],
+  "thingsToNotice": [
+    "This clause means that either party can end the contract, but the Company has more power to do so under certain circumstances.",
+    "This clause says that anything the employee creates during work hours (or outside of work hours) belongs to the company, and the employee gives up their rights to it.",
+    "A non-compete restriction means the Employee cannot work for a competitor or start their own business within a certain time frame after leaving the company.",
+    "A penalty or late charge is a fixed amount that will be paid if certain conditions are not met.",
+    "This contract says that if there's a dispute, it will be decided by courts in Bengaluru, India."
+  ],
+  "disclaimer": "ThatContract is not a lawyer and does not provide legal advice. This is an automated, plain-English overview to help you understand your document. For decisions that matter, please consult a qualified legal professional."
+}

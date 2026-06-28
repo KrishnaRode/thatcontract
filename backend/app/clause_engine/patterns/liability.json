@@ -1,0 +1,18 @@
+{
+  "id": "liability",
+  "category": "Liability",
+  "keywords": ["liability", "liable", "limitation of liability", "limited to", "in no event", "consequential damages", "indirect damages", "aggregate liability"],
+  "regex": ["\\bliab(le|ility)\\b", "\\bdamages\\b"],
+  "baseRisk": "standard",
+  "risks": [
+    {
+      "id": "unlimited_liability",
+      "title": "Liability may be unlimited",
+      "severity": "attention",
+      "regex": ["\\bunlimited\\b[^.\\n]{0,30}\\bliab", "\\bliab[^.\\n]{0,40}\\bunlimited\\b", "\\bfully\\s+liable\\b", "\\bwithout\\s+(any\\s+)?limit(ation)?\\b[^.\\n]{0,30}liab", "\\bliable\\s+for\\s+all\\b"],
+      "plainEnglish": "There may be no cap on how much one party can be held responsible for.",
+      "whyItMatters": "A liability cap limits worst-case financial exposure.",
+      "negotiationIdea": "You could suggest capping liability at the contract value or fees paid."
+    }
+  ]
+}

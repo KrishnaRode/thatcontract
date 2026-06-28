@@ -1,0 +1,18 @@
+{
+  "id": "renewal",
+  "category": "Renewal",
+  "keywords": ["renew", "renewal", "auto-renew", "automatically renew", "extend", "extension", "rollover", "roll over", "lock-in", "lock in"],
+  "regex": ["\\brenew(al|s|ed|ing)?\\b", "\\bextend(ed|s|ing|sion)?\\b", "\\block[\\-\\s]?in\\b"],
+  "baseRisk": "standard",
+  "risks": [
+    {
+      "id": "auto_renewal",
+      "title": "Automatic renewal",
+      "severity": "review",
+      "regex": ["\\bauto(matically)?[\\-\\s]?renew", "\\brenew[^.\\n]{0,30}\\bautomatically\\b", "\\bunless\\b[^.\\n]{0,40}\\b(terminated|cancelled|notice)\\b[^.\\n]{0,40}renew", "\\bshall\\s+automatically\\s+(renew|extend)\\b"],
+      "plainEnglish": "The agreement appears to renew on its own unless someone cancels in time.",
+      "whyItMatters": "Auto-renewal can quietly lock you in for another term if you miss the window.",
+      "negotiationIdea": "You could ask for a reminder before renewal, or make renewal opt-in rather than automatic."
+    }
+  ]
+}

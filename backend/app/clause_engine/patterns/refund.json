@@ -1,0 +1,18 @@
+{
+  "id": "refund",
+  "category": "Refund",
+  "keywords": ["refund", "non-refundable", "nonrefundable", "no refund", "return of fees", "money back", "reimburse"],
+  "regex": ["\\brefund(able|ed|s)?\\b", "\\bnon[\\-\\s]?refundable\\b", "\\bmoney\\s+back\\b"],
+  "baseRisk": "standard",
+  "risks": [
+    {
+      "id": "non_refundable",
+      "title": "Payments are non-refundable",
+      "severity": "review",
+      "regex": ["\\bnon[\\-\\s]?refundable\\b", "\\bno\\s+refund", "\\bshall\\s+not\\s+be\\s+refunded\\b"],
+      "plainEnglish": "Some payments appear to be non-refundable.",
+      "whyItMatters": "If things end early, you may not get money back.",
+      "negotiationIdea": "You could ask for a pro-rated refund if the agreement ends before the term."
+    }
+  ]
+}

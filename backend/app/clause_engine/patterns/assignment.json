@@ -1,0 +1,18 @@
+{
+  "id": "assignment",
+  "category": "Assignment",
+  "keywords": ["assign", "assignment", "transfer this agreement", "assign its rights", "subcontract", "novation", "successors and assigns"],
+  "regex": ["\\bassign(s|ed|ment|able)?\\b[^.\\n]{0,40}\\b(agreement|rights|obligations)\\b", "\\bsubcontract", "\\bsuccessors\\s+and\\s+assigns\\b"],
+  "baseRisk": "standard",
+  "risks": [
+    {
+      "id": "one_sided_assignment",
+      "title": "One-sided assignment rights",
+      "severity": "review",
+      "regex": ["\\bmay\\s+assign\\b[^.\\n]{0,60}\\bwithout\\b[^.\\n]{0,30}\\bconsent\\b", "\\bassign[^.\\n]{0,40}\\bat\\s+(its|their)\\s+(sole\\s+)?discretion\\b"],
+      "plainEnglish": "One party may be able to hand the contract to someone else without your consent.",
+      "whyItMatters": "You could end up dealing with a different company than you signed with.",
+      "negotiationIdea": "You could ask that any assignment needs the other side's reasonable consent."
+    }
+  ]
+}

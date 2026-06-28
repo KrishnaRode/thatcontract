@@ -1,0 +1,27 @@
+{
+  "id": "non_compete",
+  "category": "Non-compete",
+  "keywords": ["non-compete", "noncompete", "not compete", "shall not engage", "competing business", "restraint of trade", "non solicitation", "non-solicit", "shall not solicit"],
+  "regex": ["\\bnon[\\-\\s]?compete\\b", "\\bnot\\s+(directly\\s+or\\s+indirectly\\s+)?compet", "\\bcompeting\\s+(business|activity)\\b", "\\bshall\\s+not\\s+solicit\\b"],
+  "baseRisk": "review",
+  "risks": [
+    {
+      "id": "non_compete_present",
+      "title": "Non-compete restriction",
+      "severity": "review",
+      "regex": ["\\bnon[\\-\\s]?compete\\b", "\\bnot\\b[^.\\n]{0,30}\\bcompet"],
+      "plainEnglish": "There is a restriction on competing or working with rivals.",
+      "whyItMatters": "Non-competes can limit your future work options; their scope and duration matter.",
+      "negotiationIdea": "You could ask to narrow the scope, geography, or duration so it is reasonable."
+    },
+    {
+      "id": "broad_non_compete",
+      "title": "Non-compete looks broad or long",
+      "severity": "attention",
+      "regex": ["non[\\-\\s]?compete[^.\\n]{0,80}\\b([2-9]|1\\d)\\s*years?\\b", "\\bworldwide\\b[^.\\n]{0,40}compet", "compet[^.\\n]{0,40}\\bworldwide\\b", "\\b([2-9]|1\\d)\\s*years?\\b[^.\\n]{0,40}compet"],
+      "plainEnglish": "The non-compete may cover a long time or a very wide area.",
+      "whyItMatters": "Broad non-competes are harder to live with and may be unenforceable in some places.",
+      "negotiationIdea": "You could propose a shorter term and a focused geographic/industry scope."
+    }
+  ]
+}

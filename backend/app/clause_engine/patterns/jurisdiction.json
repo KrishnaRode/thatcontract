@@ -1,0 +1,18 @@
+{
+  "id": "jurisdiction",
+  "category": "Jurisdiction",
+  "keywords": ["governing law", "jurisdiction", "courts of", "subject to the laws", "exclusive jurisdiction", "venue", "courts at", "construed in accordance"],
+  "regex": ["\\bgoverning\\s+law\\b", "\\bjurisdiction\\b", "\\bcourts?\\s+(of|at|in)\\b", "\\blaws?\\s+of\\b[^.\\n]{0,40}\\b(shall|will)\\b"],
+  "baseRisk": "standard",
+  "risks": [
+    {
+      "id": "foreign_jurisdiction",
+      "title": "Disputes go to a distant jurisdiction",
+      "severity": "review",
+      "regex": ["exclusive\\s+jurisdiction", "courts?\\s+(of|at|in)\\b[^.\\n]{0,40}\\b(only|exclusively)\\b"],
+      "plainEnglish": "Disputes may have to be handled in a specific, possibly distant, location.",
+      "whyItMatters": "Litigating far from home can be costly and inconvenient.",
+      "negotiationIdea": "You could ask for a neutral or more convenient venue for disputes."
+    }
+  ]
+}

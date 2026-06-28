@@ -1,0 +1,37 @@
+# dependencies
+**/node_modules
+**/.pnp
+.pnp.js
+
+# next.js
+frontend/.next/
+frontend/out/
+frontend/build
+
+# python
+backend/.venv/
+**/__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# local runtime data (NEVER commit user documents/analysis)
+data/contracts/
+data/analysis/
+data/ocr/
+data/reports/
+data/comparisons/
+data/chat/
+data/*.db
+data/*.sqlite3
+
+# env
+.env
+.env*.local
+
+# misc
+.DS_Store
+*.pem
+*.tsbuildinfo
+frontend/next-env.d.ts
+*.log

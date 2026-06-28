@@ -1,0 +1,39 @@
+FREELANCE SERVICES AGREEMENT
+
+This Freelance Services Agreement ("Agreement") is entered into on July 15, 2025, between Pixelforge Studio ("Client"), and Ms. Sara Dsouza, an independent contractor ("Freelancer").
+
+1. SCOPE OF SERVICES AND DELIVERABLES
+The Freelancer agrees to design and develop a responsive marketing website for the Client, including up to five (5) page designs, mobile optimization, and basic SEO setup, as further described in the attached Statement of Work. The Freelancer shall deliver the completed work within forty-five (45) days of the Effective Date.
+
+2. PAYMENT TERMS
+The Client shall pay the Freelancer a total fee of $4,000 (USD Four Thousand), payable as follows: a non-refundable advance of $1,500 upon signing, and the balance of $2,500 upon delivery and acceptance of the work. Invoices shall be paid within fifteen (15) days. Late payments shall accrue interest at 2% per month.
+
+3. ACCEPTANCE
+The Client shall have seven (7) days from delivery to review and request revisions. If no feedback is provided within this period, the deliverables shall be deemed accepted.
+
+4. INTELLECTUAL PROPERTY
+Upon receipt of full payment, all intellectual property rights in the final deliverables shall transfer to and vest in the Client. The Freelancer retains ownership of any pre-existing tools, libraries, and frameworks used to create the deliverables and grants the Client a license to use them as part of the work.
+
+5. CONFIDENTIALITY
+The Freelancer shall keep confidential all non-public information of the Client received during the engagement and shall not disclose it to any third party.
+
+6. INDEPENDENT CONTRACTOR
+The Freelancer is an independent contractor and not an employee of the Client. The Freelancer is responsible for her own taxes and shall not be entitled to any employee benefits.
+
+7. TERMINATION
+Either party may terminate this Agreement by giving fourteen (14) days written notice. Upon termination, the Client shall pay for all work satisfactorily completed up to the date of termination. The advance payment shall remain non-refundable.
+
+8. LIABILITY
+In no event shall the Freelancer's total liability under this Agreement exceed the total fees paid by the Client. The Freelancer shall not be liable for any indirect or consequential damages.
+
+9. WARRANTY
+The Freelancer warrants that the deliverables will be free from material defects for a period of thirty (30) days after delivery and will correct any such defects at no additional cost. Beyond this period, the work is provided "as is" without warranty of any kind.
+
+10. GOVERNING LAW
+This Agreement shall be governed by the laws of India, and any disputes shall be resolved through binding arbitration in Goa in accordance with the Arbitration and Conciliation Act, 1996.
+
+IN WITNESS WHEREOF, the parties have executed this Agreement as of the date first written above.
+
+Pixelforge Studio                        Freelancer
+_______________________                  _______________________
+Authorized Signatory                     Sara Dsouza

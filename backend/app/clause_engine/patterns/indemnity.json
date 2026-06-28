@@ -1,0 +1,18 @@
+{
+  "id": "indemnity",
+  "category": "Indemnity",
+  "keywords": ["indemnify", "indemnity", "indemnification", "hold harmless", "defend and hold", "indemnitee", "indemnitor"],
+  "regex": ["\\bindemnif(y|ies|ied|ication)\\b", "\\bindemnit(y|ee|or)\\b", "\\bhold\\s+harmless\\b"],
+  "baseRisk": "review",
+  "risks": [
+    {
+      "id": "unlimited_indemnity",
+      "title": "Broad or unlimited indemnity",
+      "severity": "attention",
+      "regex": ["indemnif[^.\\n]{0,60}\\b(any\\s+and\\s+all|all\\s+claims|unlimited|without\\s+limit)\\b", "\\bdefend(,)?\\s+indemnify(,)?\\s+and\\s+hold\\s+harmless\\b[^.\\n]{0,60}\\ball\\b"],
+      "plainEnglish": "One side may have to cover a very wide range of the other's losses.",
+      "whyItMatters": "Broad indemnities can create large, hard-to-predict financial exposure.",
+      "negotiationIdea": "You could ask to make indemnity mutual and cap it, excluding the other side's own fault."
+    }
+  ]
+}

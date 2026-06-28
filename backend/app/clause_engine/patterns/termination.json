@@ -1,0 +1,18 @@
+{
+  "id": "termination",
+  "category": "Termination",
+  "keywords": ["terminate", "termination", "end this agreement", "cancel the agreement", "expiry of", "right to terminate", "for cause", "without cause", "vacate"],
+  "regex": ["\\bterminat(e|ion|ed|ing)\\b", "\\bend\\s+this\\s+agreement\\b"],
+  "baseRisk": "standard",
+  "risks": [
+    {
+      "id": "one_sided_termination",
+      "title": "Termination may be one-sided",
+      "severity": "review",
+      "regex": ["\\b(company|employer|landlord|client|disclosing party|we)\\b[^.\\n]{0,60}\\b(may|reserves the right to|can)\\b[^.\\n]{0,30}\\bterminat", "terminate[^.\\n]{0,40}\\bat\\s+(its|their)\\s+sole\\s+discretion\\b", "\\bat\\s+any\\s+time\\b[^.\\n]{0,30}\\bwithout\\s+(cause|reason|notice)\\b"],
+      "plainEnglish": "One party appears to have broader power to end the agreement than the other.",
+      "whyItMatters": "Balanced termination rights protect both sides equally.",
+      "negotiationIdea": "You could ask for mutual termination rights with the same notice for both parties."
+    }
+  ]
+}

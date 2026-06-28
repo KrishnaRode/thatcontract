@@ -1,0 +1,8 @@
+{
+  "id": "force_majeure",
+  "category": "Force Majeure",
+  "keywords": ["force majeure", "act of god", "acts of god", "beyond reasonable control", "unforeseen circumstances", "natural disaster", "pandemic"],
+  "regex": ["\\bforce\\s+majeure\\b", "\\bacts?\\s+of\\s+god\\b", "\\bbeyond\\b[^.\\n]{0,20}\\breasonable\\s+control\\b"],
+  "baseRisk": "standard",
+  "risks": []
+}

@@ -1,0 +1,18 @@
+{
+  "id": "notice_period",
+  "category": "Notice Period",
+  "keywords": ["notice period", "notice of", "prior notice", "advance notice", "serve notice", "written notice", "days notice", "months notice"],
+  "regex": ["\\bnotice\\s+period\\b", "\\b(\\d+)\\s*(day|days|week|weeks|month|months)\\b[^.\\n]{0,40}\\bnotice\\b", "\\bnotice\\b[^.\\n]{0,40}\\b(\\d+)\\s*(day|days|week|weeks|month|months)\\b"],
+  "baseRisk": "standard",
+  "risks": [
+    {
+      "id": "long_notice",
+      "title": "Long notice period",
+      "severity": "review",
+      "regex": ["\\b([3-9]\\d|[1-9]\\d{2,})\\s*days?\\b", "\\b([3-9]|1[0-2])\\s*months?\\b"],
+      "plainEnglish": "The notice period before leaving or ending the agreement looks long.",
+      "whyItMatters": "A longer notice period reduces how quickly you can move on.",
+      "negotiationIdea": "You could ask whether a shorter, more standard notice period works for both sides."
+    }
+  ]
+}

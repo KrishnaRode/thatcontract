@@ -1,0 +1,312 @@
+{
+  "id": "demo_nda",
+  "fileName": "nda.txt",
+  "contractType": "Non-Disclosure Agreement",
+  "pageCount": 1,
+  "createdAt": "2026-06-26T18:12:03.536118+00:00",
+  "model": "llama3.2:3b",
+  "health": "attention",
+  "summary": "This Non-Disclosure Agreement is a mutual contract between BlueOrbit Labs Inc. and Nimbus Analytics LLC. It covers the sharing of confidential information for a potential business relationship in data-analytics integration. The Receiving Party must keep the information confidential, protect it with care, and return materials upon request. The agreement has a 3-year term, but confidentiality obligations last forever. Breach may result in irreparable harm and monetary damages are inadequate.",
+  "readingTimeMin": 2,
+  "counts": {
+    "clauses": 10,
+    "risks": 3,
+    "opportunities": 7,
+    "money": 0,
+    "deadlines": 1
+  },
+  "clauses": [
+    {
+      "id": "c_f37198a555",
+      "category": "Confidentiality",
+      "title": "MUTUAL NON-DISCLOSURE AGREEMENT",
+      "originalText": "This Non-Disclosure Agreement (\"Agreement\") is entered into as of May 10, 2025, by and between BlueOrbit Labs Inc., a Delaware corporation (\"Disclosing Party\"), and Nimbus Analytics LLC (\"Receiving Party\"). Each party may act as both a Disclosing Party and a Receiving Party.",
+      "plainExplanation": "This clause explains that the parties involved in the Non-Disclosure Agreement can switch roles, meaning one party can share confidential information and then receive it back.",
+      "whyExists": "This kind of clause exists to ensure clarity and flexibility in agreements where multiple individuals or teams may be involved.",
+      "whatItMeans": "For you as a reader, this means that the agreement is not limited to specific roles or parties, making it more adaptable to changing circumstances.",
+      "exampleScenario": "Imagine two colleagues working on a project together. One day, they switch roles, and one colleague becomes the new 'disclosing party'. This clause ensures that the confidentiality agreement remains in effect regardless of role changes.",
+      "potentialRisk": "",
+      "negotiationSuggestion": "You could ask your lawyer or the other party to clarify how this clause will be applied in specific situations.",
+      "ifIgnored": "If overlooked, you might be surprised by how this part of the agreement plays out later.",
+      "relatedClauseIds": [
+        "c_8d8d265058",
+        "c_6880f1b8fd",
+        "c_2aa8487901",
+        "c_d56c75282b",
+        "c_52c779263f"
+      ],
+      "riskLevel": "standard",
+      "confidence": 0.85,
+      "source": "hybrid"
+    },
+    {
+      "id": "c_8d8d265058",
+      "category": "Confidentiality",
+      "title": "1. PURPOSE",
+      "originalText": "The parties wish to explore a potential business relationship in connection with a data-analytics integration (the \"Purpose\"), and in connection with this Purpose, each party may disclose certain confidential and proprietary information to the other.",
+      "plainExplanation": "This clause is about protecting sensitive information that will be shared between the parties. It ensures that both sides keep confidential and proprietary details private.",
+      "whyExists": "This kind of clause exists to prevent unauthorized use or disclosure of sensitive information, which can harm one party's business or reputation.",
+      "whatItMeans": "For you as a reader, this means that you should not share the confidential information with anyone outside of the agreed-upon relationship without permission from both parties.",
+      "exampleScenario": "Imagine you're working on a project with a new partner, and they need to see some sensitive data about your business. This clause would ensure that you only share that data with them, and not with others.",
+      "potentialRisk": "If this confidential information is leaked or misused, it could harm your business's reputation or lead to financial losses.",
+      "negotiationSuggestion": "You could ask for clarification on what specific information is considered 'confidential' and how it will be protected during the collaboration.",
+      "ifIgnored": "If overlooked, you might be surprised by how this part of the agreement plays out later.",
+      "relatedClauseIds": [
+        "c_f37198a555",
+        "c_6880f1b8fd",
+        "c_2aa8487901",
+        "c_d56c75282b",
+        "c_52c779263f"
+      ],
+      "riskLevel": "standard",
+      "confidence": 0.98,
+      "source": "hybrid"
+    },
+    {
+      "id": "c_6880f1b8fd",
+      "category": "Confidentiality",
+      "title": "2. DEFINITION OF CONFIDENTIAL INFORMATION",
+      "originalText": "\"Confidential Information\" means any information disclosed by one party to the other, whether orally, in writing, or in any other form, that is designated as confidential or that reasonably should be understood to be confidential, including but not limited to business plans, source code, customer data, pricing, and technical know-how.",
+      "plainExplanation": "This clause defines what 'Confidential Information' means. It includes information that's meant to be kept secret, like business plans, customer data, and technical details.",
+      "whyExists": "This kind of clause exists to protect sensitive information shared between parties.",
+      "whatItMeans": "For you as a reader, it means that any information shared with the other party is considered confidential and should not be shared with others.",
+      "exampleScenario": "Imagine you're working on a project with a partner, and they share their business plan with you. This clause would cover that information as Confidential Information.",
+      "potentialRisk": "If you disclose this confidential information without permission, it could harm your relationship or even lead to legal issues.",
+      "negotiationSuggestion": "You could ask for clarification on what specific types of information are considered Confidential Information in this agreement.",
+      "ifIgnored": "If overlooked, you might be surprised by how this part of the agreement plays out later.",
+      "relatedClauseIds": [
+        "c_f37198a555",
+        "c_8d8d265058",
+        "c_2aa8487901",
+        "c_d56c75282b",
+        "c_52c779263f"
+      ],
+      "riskLevel": "standard",
+      "confidence": 0.85,
+      "source": "hybrid"
+    },
+    {
+      "id": "c_2aa8487901",
+      "category": "Confidentiality",
+      "title": "3. OBLIGATIONS OF THE RECEIVING PARTY",
+      "originalText": "The Receiving Party shall not disclose any Confidential Information to any third party and shall use the Confidential Information solely for the Purpose. The Receiving Party shall protect the Confidential Information using at least the same degree of care it uses for its own confidential information.",
+      "plainExplanation": "This clause means you promise not to share confidential information with others and to keep it safe, just like you would your own secrets.",
+      "whyExists": "This kind of clause exists to protect the confidentiality of sensitive information shared between parties.",
+      "whatItMeans": "For you, this means being careful about who you tell and what you do with the confidential information, so you don't accidentally share it or lose it.",
+      "exampleScenario": "Imagine you're working on a project and someone shares confidential business plans with you. This clause would mean you promise not to show those plans to anyone else or use them for anything other than the original purpose.",
+      "potentialRisk": "If you breach this confidentiality, you could be in trouble with the person who shared the information, which might harm your relationship or reputation.",
+      "negotiationSuggestion": "You could ask for clarification on what exactly is considered 'confidential' and how to handle situations where you're unsure whether something should be kept secret.",
+      "ifIgnored": "If overlooked, you might be surprised by how this part of the agreement plays out later.",
+      "relatedClauseIds": [
+        "c_f37198a555",
+        "c_8d8d265058",
+        "c_6880f1b8fd",
+        "c_d56c75282b",
+        "c_52c779263f"
+      ],
+      "riskLevel": "standard",
+      "confidence": 0.98,
+      "source": "hybrid"
+    },
+    {
+      "id": "c_d56c75282b",
+      "category": "Confidentiality",
+      "title": "4. TERM AND DURATION",
+      "originalText": "This Agreement shall remain in effect for a period of three (3) years from the Effective Date. The confidentiality obligations set forth herein shall survive termination and shall continue in perpetuity with respect to any trade secrets.",
+      "plainExplanation": "This clause ensures that the confidentiality obligations in the agreement remain in effect even after the initial three-year period ends. It means that as long as you're bound by the agreement, you'll still have to keep confidential information secret.",
+      "whyExists": "This kind of clause exists because businesses often want to protect their trade secrets and sensitive information from being shared with others.",
+      "whatItMeans": "For you specifically, this means that even if the three-year period ends, you'll still be expected to maintain confidentiality about any confidential information you've received under the agreement.",
+      "exampleScenario": "Imagine you're working on a project for a company and they share some sensitive information with you. This clause would ensure that you keep that information secret even after your contract ends.",
+      "potentialRisk": "The main thing to be aware of is that if you breach this confidentiality obligation, it could damage your reputation or relationships with the company.",
+      "negotiationSuggestion": "You could ask for clarification on what specific confidential information is being protected and how it will be handled after the three-year period ends.",
+      "ifIgnored": "If overlooked, you might be surprised by how this part of the agreement plays out later.",
+      "relatedClauseIds": [
+        "c_f37198a555",
+        "c_8d8d265058",
+        "c_6880f1b8fd",
+        "c_2aa8487901",
+        "c_52c779263f"
+      ],
+      "riskLevel": "review",
+      "confidence": 0.98,
+      "source": "hybrid"
+    },
+    {
+      "id": "c_52c779263f",
+      "category": "Confidentiality",
+      "title": "5. EXCLUSIONS",
+      "originalText": "Confidential Information does not include information that is or becomes publicly available through no fault of the Receiving Party, or that was rightfully known prior to disclosure.",
+      "plainExplanation": "This clause helps clarify what information is considered confidential. It means that even if the information becomes public or was already known, it's still protected as long as the person receiving it didn't intentionally share it.",
+      "whyExists": "This kind of clause exists to ensure both parties understand what information is truly sensitive and should be kept private.",
+      "whatItMeans": "For you, specifically, this means that if you receive confidential information, you don't have to worry about keeping it secret if someone else already knew about it or if it becomes public through no fault of your own.",
+      "exampleScenario": "Imagine you're working on a project with a friend and they share some details with you. If those details were already publicly available before you started working together, this clause would protect them as confidential information.",
+      "potentialRisk": "",
+      "negotiationSuggestion": "You could ask your partner to clarify what specific types of information are considered confidential in the agreement.",
+      "ifIgnored": "If overlooked, you might be surprised by how this part of the agreement plays out later.",
+      "relatedClauseIds": [
+        "c_f37198a555",
+        "c_8d8d265058",
+        "c_6880f1b8fd",
+        "c_2aa8487901",
+        "c_d56c75282b"
+      ],
+      "riskLevel": "standard",
+      "confidence": 0.85,
+      "source": "hybrid"
+    },
+    {
+      "id": "c_8167641c33",
+      "category": "Liability",
+      "title": "6. REMEDIES",
+      "originalText": "The parties agree that any breach of this Agreement may cause irreparable harm for which monetary damages would be inadequate, and the Disclosing Party shall be entitled to seek injunctive relief. In addition, the breaching party shall be liable for all damages, including consequential and indirect damages, without limitation.",
+      "plainExplanation": "This clause means that if one party breaks the agreement, the other party can get special help from the court to stop them from breaking it again. It also says that the breaching party will be responsible for any damages they cause, including extra costs and problems that weren't directly related to the main issue.",
+      "whyExists": "This kind of clause exists because agreements often involve sensitive information or trade secrets, and courts want to protect those things from being shared with others.",
+      "whatItMeans": "For you specifically, this means that if you're a part of an agreement like this, you should be aware that breaking it can have serious consequences, including the possibility of court intervention.",
+      "exampleScenario": "Imagine you sign a contract to keep your friend's new business idea secret. If they break the promise and share the idea with someone else, the other party could ask the court for help to stop them from sharing more information.",
+      "potentialRisk": "The main thing to be aware of is that breaking an agreement can lead to serious consequences, including court intervention.",
+      "negotiationSuggestion": "You could ask your lawyer or the other party if there's a way to limit the scope of this clause or negotiate alternative remedies for breaching parties.",
+      "ifIgnored": "If overlooked, you might be surprised by how this part of the agreement plays out later.",
+      "relatedClauseIds": [],
+      "riskLevel": "attention",
+      "confidence": 0.98,
+      "source": "hybrid"
+    },
+    {
+      "id": "c_02031dc578",
+      "category": "Confidentiality",
+      "title": "7. NO LICENSE",
+      "originalText": "Nothing in this Agreement grants any license or rights to the Confidential Information except as expressly set forth herein.",
+      "plainExplanation": "This clause means that the agreement only allows you to use or share the confidential information as stated in the contract. It doesn't give you any extra permission to use it.",
+      "whyExists": "This kind of clause exists to protect sensitive information from being shared without permission.",
+      "whatItMeans": "For you, this means that you should only use the confidential information for the purposes specified in the contract, and not share it with anyone else without explicit permission.",
+      "exampleScenario": "Imagine you're working on a project and your company shares some financial data with you. This clause would ensure that you can only use that data to complete the project, and not sell it or share it with others.",
+      "potentialRisk": "",
+      "negotiationSuggestion": "You could ask for clarification on what specific uses are allowed for the confidential information.",
+      "ifIgnored": "If overlooked, you might be surprised by how this part of the agreement plays out later.",
+      "relatedClauseIds": [
+        "c_f37198a555",
+        "c_8d8d265058",
+        "c_6880f1b8fd",
+        "c_2aa8487901",
+        "c_d56c75282b"
+      ],
+      "riskLevel": "standard",
+      "confidence": 0.85,
+      "source": "hybrid"
+    },
+    {
+      "id": "c_081e678651",
+      "category": "Jurisdiction",
+      "title": "8. GOVERNING LAW",
+      "originalText": "This Agreement shall be governed by the laws of the State of Delaware, USA, and the parties consent to the exclusive jurisdiction of the courts located in Wilmington, Delaware.",
+      "plainExplanation": "This clause states that any disputes or issues arising from the agreement will be resolved by courts in Wilmington, Delaware, and are subject to the laws of the State of Delaware. This means that both parties agree to give up their right to take the case to a different court or jurisdiction.",
+      "whyExists": "This kind of clause exists to ensure clarity and consistency in the resolution of disputes, as well as to protect the interests of both parties by limiting their ability to take the dispute to a different court.",
+      "whatItMeans": "For you, as a regular person, this means that if there's an issue with the agreement, it will be resolved through the courts in Wilmington, Delaware, and according to the laws of Delaware.",
+      "exampleScenario": "Imagine you're working on a project with someone, and they share confidential information with you. If you were to disclose that information without permission, this clause would mean that any disputes or issues related to that disclosure would be resolved through the courts in Wilmington, Delaware.",
+      "potentialRisk": "Disputes may have to be handled in a specific, possibly distant, location.",
+      "negotiationSuggestion": "You could ask your lawyer or the other party if there's flexibility in the jurisdiction or court selection process.",
+      "ifIgnored": "If overlooked, you might be surprised by how this part of the agreement plays out later.",
+      "relatedClauseIds": [],
+      "riskLevel": "review",
+      "confidence": 0.97,
+      "source": "hybrid"
+    },
+    {
+      "id": "c_63a4289ba4",
+      "category": "Confidentiality",
+      "title": "9. RETURN OF MATERIALS",
+      "originalText": "Upon written request, the Receiving Party shall promptly return or destroy all Confidential Information and certify such destruction in writing.\n\nIN WITNESS WHEREOF, the parties have executed this Mutual Non-Disclosure Agreement as of the date first above written.\n\nBlueOrbit Labs Inc.                          Nimbus Analytics LLC\n_______________________                      _______________________",
+      "plainExplanation": "This clause requires the receiving party to return or destroy confidential information upon request, ensuring it doesn't fall into the wrong hands. It's a way to protect sensitive information shared between parties.",
+      "whyExists": "This kind of clause exists to safeguard confidential information and prevent its misuse.",
+      "whatItMeans": "For you, as the receiving party, this means that if you need to access or use confidential information, you'll be asked to return it or destroy it once your work is done.",
+      "exampleScenario": "Imagine you're working with a company on a project and they share some sensitive data with you. If you need to leave the company, this clause ensures you won't take that data with you.",
+      "potentialRisk": "If not followed, confidential information could be misused or leaked.",
+      "negotiationSuggestion": "You could ask for clarification on what constitutes 'confidential information' and how often you'll be asked to return it.",
+      "ifIgnored": "If overlooked, the confidentiality agreement may not be enforced, potentially leading to issues with the other party.",
+      "relatedClauseIds": [
+        "c_f37198a555",
+        "c_8d8d265058",
+        "c_6880f1b8fd",
+        "c_2aa8487901",
+        "c_d56c75282b"
+      ],
+      "riskLevel": "standard",
+      "confidence": 0.98,
+      "source": "hybrid"
+    }
+  ],
+  "risks": [
+    {
+      "id": "r_2f19827c01",
+      "title": "Confidentiality may last indefinitely",
+      "severity": "review",
+      "category": "Confidentiality",
+      "plainEnglish": "The confidentiality obligations will last even after the initial 3-year period ends, and they won't expire.",
+      "whyItMatters": "This means that the confidential information can be protected for a very long time, potentially forever.",
+      "example": "A company shares a secret recipe with a partner, but the agreement says the secrecy will last even after their partnership ends or expires.",
+      "negotiationIdea": "Discuss how long confidentiality should last and whether it's reasonable to protect sensitive information indefinitely.",
+      "saferWording": "Instead of 'indefinitely', consider using phrases like 'for as long as necessary' or 'until further notice' for more balanced wording.",
+      "clauseId": "c_d56c75282b"
+    },
+    {
+      "id": "r_9a083d95fb",
+      "title": "Liability may be unlimited",
+      "severity": "attention",
+      "category": "Liability",
+      "plainEnglish": "This clause means that if one party breaks the agreement, they could face unlimited financial losses and potentially be stopped from doing what they were supposed to do.",
+      "whyItMatters": "It's a way for the parties to protect themselves in case of a breach, but it can also create uncertainty and risk.",
+      "example": "Imagine you're working on a secret project with a partner. If they share confidential information without permission, you might want to limit their liability to avoid huge financial losses.",
+      "negotiationIdea": "Discuss how the parties can balance their need for protection with the potential risks of unlimited liability.",
+      "saferWording": "Instead of 'unlimited', consider using language like 'substantial' or 'excessive' to limit liability while still providing adequate protection.",
+      "clauseId": "c_8167641c33"
+    },
+    {
+      "id": "r_abbba24121",
+      "title": "Disputes go to a distant jurisdiction",
+      "severity": "review",
+      "category": "Jurisdiction",
+      "plainEnglish": "This clause means that if there's a disagreement about the agreement, it will be decided by courts in Wilmington, Delaware, according to Delaware law.",
+      "whyItMatters": "It's worth noting because it specifies which jurisdiction has authority over any disputes that may arise from this agreement.",
+      "example": "If you and your partner disagree about what the agreement says, a court in Wilmington, Delaware will decide the issue.",
+      "negotiationIdea": "You could discuss with your partner how having a specific jurisdiction for disputes can impact their comfort level with the agreement.",
+      "saferWording": "Instead of saying 'exclusive jurisdiction', you might consider using language that allows for alternative dispute resolution methods, such as mediation or arbitration.",
+      "clauseId": "c_081e678651"
+    }
+  ],
+  "money": [],
+  "deadlines": [
+    {
+      "type": "Duration",
+      "label": "three (3) years",
+      "when": "three (3) years",
+      "clauseRef": "c_d56c75282b",
+      "id": "d_2b4c6064fe",
+      "plainEnglish": "The agreement will last for three years."
+    }
+  ],
+  "missingClauses": [
+    {
+      "category": "Termination",
+      "label": "Term / Duration",
+      "whyExpected": "How long the confidentiality obligation lasts."
+    },
+    {
+      "category": "Penalty",
+      "label": "Remedies / Damages",
+      "whyExpected": "What happens if confidential information leaks."
+    }
+  ],
+  "thingsWorthDiscussing": [
+    "How will you handle situations where public information becomes available without fault?",
+    "Can we discuss the implications of unlimited liability for breaches?",
+    "What are your thoughts on using Delaware law as the governing jurisdiction?",
+    "Is there flexibility in the term duration or exclusions from confidential information?",
+    "How can we ensure that both parties protect each other's confidential information?"
+  ],
+  "thingsToNotice": [
+    "indefinite confidentiality period",
+    "liability for irreparable harm",
+    "exclusive jurisdiction of Delaware courts"
+  ],
+  "disclaimer": "ThatContract is not a lawyer and does not provide legal advice. This is an automated, plain-English overview to help you understand your document. For decisions that matter, please consult a qualified legal professional."
+}

@@ -1,0 +1,18 @@
+{
+  "id": "confidentiality",
+  "category": "Confidentiality",
+  "keywords": ["confidential", "confidentiality", "non-disclosure", "nondisclosure", "proprietary information", "trade secret", "shall keep secret", "not disclose"],
+  "regex": ["\\bconfidential(ity)?\\b", "\\bnon[\\-\\s]?disclosure\\b", "\\bproprietary\\s+information\\b", "\\btrade\\s+secret", "\\bnot\\s+disclose\\b"],
+  "baseRisk": "standard",
+  "risks": [
+    {
+      "id": "perpetual_confidentiality",
+      "title": "Confidentiality may last indefinitely",
+      "severity": "review",
+      "regex": ["confidential[^.\\n]{0,60}\\b(perpetu|indefinite|forever|in\\s+perpetuity|survive\\s+termination)\\b", "\\b(perpetu|indefinite|forever)\\b[^.\\n]{0,40}confidential"],
+      "plainEnglish": "The duty to keep information secret may continue with no end date.",
+      "whyItMatters": "Open-ended confidentiality obligations are hard to track over time.",
+      "negotiationIdea": "You could ask for a reasonable time limit (for example, a few years after the contract ends)."
+    }
+  ]
+}

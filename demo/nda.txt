@@ -1,0 +1,35 @@
+MUTUAL NON-DISCLOSURE AGREEMENT
+
+This Non-Disclosure Agreement ("Agreement") is entered into as of May 10, 2025, by and between BlueOrbit Labs Inc., a Delaware corporation ("Disclosing Party"), and Nimbus Analytics LLC ("Receiving Party"). Each party may act as both a Disclosing Party and a Receiving Party.
+
+1. PURPOSE
+The parties wish to explore a potential business relationship in connection with a data-analytics integration (the "Purpose"), and in connection with this Purpose, each party may disclose certain confidential and proprietary information to the other.
+
+2. DEFINITION OF CONFIDENTIAL INFORMATION
+"Confidential Information" means any information disclosed by one party to the other, whether orally, in writing, or in any other form, that is designated as confidential or that reasonably should be understood to be confidential, including but not limited to business plans, source code, customer data, pricing, and technical know-how.
+
+3. OBLIGATIONS OF THE RECEIVING PARTY
+The Receiving Party shall not disclose any Confidential Information to any third party and shall use the Confidential Information solely for the Purpose. The Receiving Party shall protect the Confidential Information using at least the same degree of care it uses for its own confidential information.
+
+4. TERM AND DURATION
+This Agreement shall remain in effect for a period of three (3) years from the Effective Date. The confidentiality obligations set forth herein shall survive termination and shall continue in perpetuity with respect to any trade secrets.
+
+5. EXCLUSIONS
+Confidential Information does not include information that is or becomes publicly available through no fault of the Receiving Party, or that was rightfully known prior to disclosure.
+
+6. REMEDIES
+The parties agree that any breach of this Agreement may cause irreparable harm for which monetary damages would be inadequate, and the Disclosing Party shall be entitled to seek injunctive relief. In addition, the breaching party shall be liable for all damages, including consequential and indirect damages, without limitation.
+
+7. NO LICENSE
+Nothing in this Agreement grants any license or rights to the Confidential Information except as expressly set forth herein.
+
+8. GOVERNING LAW
+This Agreement shall be governed by the laws of the State of Delaware, USA, and the parties consent to the exclusive jurisdiction of the courts located in Wilmington, Delaware.
+
+9. RETURN OF MATERIALS
+Upon written request, the Receiving Party shall promptly return or destroy all Confidential Information and certify such destruction in writing.
+
+IN WITNESS WHEREOF, the parties have executed this Mutual Non-Disclosure Agreement as of the date first above written.
+
+BlueOrbit Labs Inc.                          Nimbus Analytics LLC
+_______________________                      _______________________

@@ -1,0 +1,18 @@
+{
+  "id": "penalty",
+  "category": "Penalty",
+  "keywords": ["penalty", "penalties", "liquidated damages", "late fee", "late payment", "default", "forfeit", "forfeiture", "fine", "interest on", "per annum"],
+  "regex": ["\\bpenalt(y|ies)\\b", "\\bliquidated\\s+damages\\b", "\\blate\\s+(fee|payment|charge)\\b", "\\bforfeit", "\\bdefault\\b"],
+  "baseRisk": "review",
+  "risks": [
+    {
+      "id": "hidden_penalty",
+      "title": "Penalty or late charge",
+      "severity": "review",
+      "regex": ["\\bpenalt", "\\bliquidated\\s+damages\\b", "\\blate\\s+(fee|charge)\\b", "\\bforfeit", "\\b\\d+\\s*%\\b[^.\\n]{0,40}(per\\s+(month|annum|day)|interest|late)"],
+      "plainEnglish": "There is a penalty, late fee, or forfeiture if something is missed.",
+      "whyItMatters": "Penalties can add up quickly, especially percentage-based ones.",
+      "negotiationIdea": "You could ask for a grace period before any penalty applies, and a cap on the total."
+    }
+  ]
+}

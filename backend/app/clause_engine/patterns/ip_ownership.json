@@ -1,0 +1,18 @@
+{
+  "id": "ip_ownership",
+  "category": "Intellectual Property",
+  "keywords": ["intellectual property", "ip rights", "copyright", "patent", "trademark", "work product", "work made for hire", "moral rights", "inventions", "assigns all", "vest in"],
+  "regex": ["\\bintellectual\\s+property\\b", "\\bcopyright\\b", "\\bwork\\s+(product|made\\s+for\\s+hire)\\b", "\\b(invention|patent|trademark)s?\\b"],
+  "baseRisk": "standard",
+  "risks": [
+    {
+      "id": "broad_ip_assignment",
+      "title": "Broad IP assignment",
+      "severity": "review",
+      "regex": ["\\bassign(s|ed|ment)?\\b[^.\\n]{0,60}\\ball\\b[^.\\n]{0,40}\\b(intellectual property|rights|inventions|work)\\b", "\\ball\\b[^.\\n]{0,40}\\bvest(s)?\\s+in\\b", "\\bany\\s+and\\s+all\\b[^.\\n]{0,40}\\b(intellectual property|inventions|work)\\b", "\\bwaive[s]?\\b[^.\\n]{0,30}\\bmoral\\s+rights\\b"],
+      "plainEnglish": "The agreement may assign a wide range of intellectual property to the other party.",
+      "whyItMatters": "Broad IP transfer can include work made outside the engagement or on your own time.",
+      "negotiationIdea": "You could ask to limit the assignment to work directly created for this engagement."
+    }
+  ]
+}

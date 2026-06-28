@@ -1,0 +1,18 @@
+{
+  "id": "warranty",
+  "category": "Warranty",
+  "keywords": ["warrant", "warranty", "warranties", "represents and warrants", "as is", "as-is", "no warranty", "disclaim", "merchantability", "fitness for"],
+  "regex": ["\\bwarrant(y|ies|s|ed)?\\b", "\\bas[\\-\\s]is\\b", "\\bmerchantability\\b", "\\bfitness\\s+for\\b"],
+  "baseRisk": "standard",
+  "risks": [
+    {
+      "id": "as_is_no_warranty",
+      "title": "Provided 'as is' with no warranty",
+      "severity": "review",
+      "regex": ["\\bas[\\-\\s]is\\b", "\\bno\\s+warrant", "\\bdisclaim[s]?\\b[^.\\n]{0,40}warrant", "\\bwithout\\s+(any\\s+)?warrant"],
+      "plainEnglish": "Goods or services may be provided without any promises about quality.",
+      "whyItMatters": "If something is defective, there may be no obligation to fix or replace it.",
+      "negotiationIdea": "You could ask for a basic warranty covering defects for a reasonable period."
+    }
+  ]
+}

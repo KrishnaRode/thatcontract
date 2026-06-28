@@ -1,0 +1,42 @@
+EMPLOYMENT AGREEMENT
+
+This Employment Agreement ("Agreement") is made on the 1st day of April, 2025, between Acme Technologies Private Limited, a company incorporated under the laws of India having its registered office at 4th Floor, Tower B, Cyber Park, Bengaluru ("Company" or "Employer"), and Mr. Rohan Mehta, residing at 22 Lake View Road, Pune ("Employee").
+
+1. APPOINTMENT AND DESIGNATION
+The Company hereby appoints the Employee to the position of Senior Software Engineer. The Employee shall report to the Engineering Manager and shall perform such duties as are customary for this role and as may reasonably be assigned by the Company from time to time.
+
+2. COMMENCEMENT AND PROBATION
+The Employee's employment shall commence on 15th April, 2025. The Employee shall be on probation for a period of six (6) months, during which either party may terminate this Agreement by giving fifteen (15) days written notice.
+
+3. COMPENSATION
+The Company shall pay the Employee a gross annual salary (CTC) of Rs. 24,00,000 (Rupees Twenty Four Lakh) per annum, payable in twelve equal monthly installments of Rs. 2,00,000 per month, subject to applicable tax deductions at source. The Employee shall also be eligible for a performance bonus of up to Rs. 3,00,000 per year at the sole discretion of the Company.
+
+4. WORKING HOURS
+The Employee shall work five days a week. Normal working hours shall be from 9:30 AM to 6:30 PM, with such flexibility as the role demands.
+
+5. NOTICE PERIOD AND TERMINATION
+After confirmation, either party may terminate this Agreement by giving ninety (90) days prior written notice or salary in lieu thereof. Notwithstanding the foregoing, the Company may terminate the Employee's services at any time without notice in the event of misconduct, breach of this Agreement, or unsatisfactory performance, as determined by the Company at its sole discretion.
+
+6. CONFIDENTIALITY
+The Employee shall keep confidential all proprietary information, trade secrets, customer lists, and business plans of the Company. This confidentiality obligation shall survive the termination of this Agreement and shall continue in perpetuity.
+
+7. INTELLECTUAL PROPERTY
+The Employee agrees that any and all inventions, designs, code, works, and intellectual property created by the Employee during the course of employment, whether or not during working hours, shall be the sole and exclusive property of the Company. The Employee hereby assigns all such rights to the Company and waives all moral rights therein.
+
+8. NON-COMPETE AND NON-SOLICITATION
+During the term of employment and for a period of two (2) years following termination, the Employee shall not, directly or indirectly, engage in or be employed by any competing business anywhere in India. The Employee shall further not solicit any employees or customers of the Company for a period of twelve (12) months after leaving.
+
+9. NON-DISCLOSURE PENALTY
+In the event of any breach of the confidentiality or non-compete obligations, the Employee shall be liable to pay liquidated damages of Rs. 10,00,000 to the Company, in addition to any other remedies available at law.
+
+10. GOVERNING LAW AND JURISDICTION
+This Agreement shall be governed by and construed in accordance with the laws of India. The courts at Bengaluru shall have exclusive jurisdiction over any disputes arising out of this Agreement.
+
+11. ENTIRE AGREEMENT
+This Agreement constitutes the entire understanding between the parties and supersedes all prior discussions, representations, and agreements.
+
+IN WITNESS WHEREOF, the parties have executed this Agreement on the date first written above.
+
+For Acme Technologies Private Limited                Employee
+_______________________                              _______________________
+Authorized Signatory                                  Rohan Mehta

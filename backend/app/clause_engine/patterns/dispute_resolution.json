@@ -1,0 +1,18 @@
+{
+  "id": "dispute_resolution",
+  "category": "Arbitration",
+  "keywords": ["arbitration", "arbitrator", "mediation", "dispute resolution", "dispute shall be", "binding arbitration", "waive the right to", "class action", "jury trial"],
+  "regex": ["\\barbitrat(ion|or|e)\\b", "\\bmediation\\b", "\\bdispute\\s+resolution\\b", "\\bdispute[s]?\\b[^.\\n]{0,40}\\b(shall|will|to be)\\b[^.\\n]{0,40}\\b(resolved|settled|referred)\\b"],
+  "baseRisk": "standard",
+  "risks": [
+    {
+      "id": "mandatory_arbitration",
+      "title": "Mandatory arbitration",
+      "severity": "review",
+      "regex": ["\\bbinding\\s+arbitration\\b", "\\bshall\\b[^.\\n]{0,30}\\barbitrat", "\\bwaive[s]?\\b[^.\\n]{0,40}\\b(jury\\s+trial|class\\s+action|right\\s+to\\s+sue)\\b", "\\bsole\\s+remedy\\b[^.\\n]{0,30}arbitrat"],
+      "plainEnglish": "Disputes may have to go to arbitration instead of court.",
+      "whyItMatters": "Arbitration can limit appeals and the ability to join a class action.",
+      "negotiationIdea": "You could ask to keep the option of small-claims court, or to share arbitration costs fairly."
+    }
+  ]
+}

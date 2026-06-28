@@ -1,0 +1,412 @@
+{
+  "id": "demo_rental",
+  "fileName": "rental_agreement.txt",
+  "contractType": "Rental Agreement",
+  "pageCount": 1,
+  "createdAt": "2026-06-26T18:31:31.793126+00:00",
+  "model": "llama3.2:3b",
+  "health": "attention",
+  "summary": "This Residential Rental Agreement is a balanced contract between Mrs. Anita Sharma (Landlord) and Mr. Karan Patel (Tenant). It covers key aspects such as rent, security deposit, maintenance, use of premises, notice and termination, late payment penalty, governing law, and renewal. The agreement has a lock-in period of six months and requires mutual consent for renewal. Rent increases by 10% upon renewal. The contract is governed by the laws of India.",
+  "readingTimeMin": 2,
+  "counts": {
+    "clauses": 11,
+    "risks": 3,
+    "opportunities": 9,
+    "money": 4,
+    "deadlines": 6
+  },
+  "clauses": [
+    {
+      "id": "c_6d58666671",
+      "category": "Payment",
+      "title": "RESIDENTIAL RENTAL AGREEMENT",
+      "originalText": "This Rental Agreement (\"Agreement\") is made on June 1, 2025, between Mrs. Anita Sharma, owner of the property at Flat 502, Green Meadows Apartments, Andheri West, Mumbai (\"Landlord\"), and Mr. Karan Patel (\"Tenant\").",
+      "plainExplanation": "This clause states the names and addresses of the parties involved in the rental agreement, establishing who is the landlord and who is the tenant.",
+      "whyExists": "This type of clause exists to provide clarity on the identity of the parties involved, ensuring that both the landlord and tenant are aware of each other's roles and responsibilities.",
+      "whatItMeans": "For the reader, this means understanding that Mrs. Anita Sharma is the owner of the property and Mr. Karan Patel is the person renting it.",
+      "exampleScenario": "If you're a new tenant moving into Flat 502, Green Meadows Apartments, reading this clause helps you confirm your identity as the tenant.",
+      "potentialRisk": "",
+      "negotiationSuggestion": "You could ask to review and agree on the names and addresses of the parties involved before signing the agreement.",
+      "ifIgnored": "If overlooked, you might be surprised by how this part of the agreement plays out later.",
+      "relatedClauseIds": [
+        "c_f4fe126906",
+        "c_0d28829ec8",
+        "c_860a4a8353",
+        "c_046d1cfb0d",
+        "c_6fb7c22227"
+      ],
+      "riskLevel": "standard",
+      "confidence": 0.67,
+      "source": "hybrid"
+    },
+    {
+      "id": "c_f4fe126906",
+      "category": "Payment",
+      "title": "1. PREMISES",
+      "originalText": "The Landlord agrees to let and the Tenant agrees to take on rent the residential flat described above (\"Premises\"), together with fixtures and fittings as listed in the annexed inventory.",
+      "plainExplanation": "This clause describes the agreement between the Landlord and Tenant regarding the rental of a residential flat. It outlines what is included in the rent, which is the flat itself along with its fixtures and fittings.",
+      "whyExists": "This type of clause exists to ensure clarity on what is being rented and what is included in the rent, preventing misunderstandings between the parties.",
+      "whatItMeans": "For the Tenant, this means they are responsible for paying rent that covers the cost of the flat and its fixtures. For the Landlord, it ensures they are providing the agreed-upon property to the Tenant.",
+      "exampleScenario": "If the Tenant moves into a new flat and discovers that some furniture is missing, they can refer back to this clause to understand their responsibilities regarding the rent.",
+      "potentialRisk": "The main risk here is that either party may misinterpret what is included in the rent, leading to disputes over who is responsible for certain expenses.",
+      "negotiationSuggestion": "They could ask to have a detailed list of fixtures and fittings included in the annexed inventory to avoid any confusion.",
+      "ifIgnored": "If overlooked, this clause may lead to misunderstandings or disputes between the parties regarding what is included in the rent.",
+      "relatedClauseIds": [
+        "c_6d58666671",
+        "c_0d28829ec8",
+        "c_860a4a8353",
+        "c_046d1cfb0d",
+        "c_6fb7c22227"
+      ],
+      "riskLevel": "standard",
+      "confidence": 0.85,
+      "source": "hybrid"
+    },
+    {
+      "id": "c_f7ea842070",
+      "category": "Renewal",
+      "title": "2. TERM",
+      "originalText": "This Agreement shall be for a period of eleven (11) months commencing from June 1, 2025. The Tenant shall not be entitled to vacate the Premises before the expiry of a lock-in period of six (6) months.",
+      "plainExplanation": "This clause sets a fixed term for the rental agreement, which is 11 months starting from June 1, 2025. It also specifies that the tenant cannot leave the premises before the end of a 6-month lock-in period.",
+      "whyExists": "This kind of clause exists to provide stability and predictability for both the landlord and the tenant, ensuring they can plan ahead and make necessary arrangements.",
+      "whatItMeans": "For the tenant, this means they must stay in the premises for at least 6 months after the agreement starts. For the landlord, it ensures a certain level of security and continuity.",
+      "exampleScenario": "If you sign this agreement, you'll have to stay in your apartment from June 1, 2025, until December 31, 2025, unless you can negotiate an earlier exit with your landlord.",
+      "potentialRisk": "",
+      "negotiationSuggestion": "You could ask if there's any flexibility in the lock-in period or if it's possible to renegotiate the terms of the agreement.",
+      "ifIgnored": "If overlooked, you might be surprised by how this part of the agreement plays out later.",
+      "relatedClauseIds": [
+        "c_5a7dbee833"
+      ],
+      "riskLevel": "standard",
+      "confidence": 0.85,
+      "source": "hybrid"
+    },
+    {
+      "id": "c_0d28829ec8",
+      "category": "Payment",
+      "title": "3. RENT",
+      "originalText": "The Tenant shall pay a monthly rent of Rs. 45,000 (Rupees Forty Five Thousand) payable in advance on or before the 5th day of each calendar month. Rent shall increase by ten percent (10%) upon renewal.",
+      "plainExplanation": "This clause states that the tenant must pay a fixed monthly rent of Rs. 45,000 in advance on or before the 5th day of each month. The rent will increase by 10% when the agreement is renewed.",
+      "whyExists": "This type of clause exists to ensure the landlord receives regular and predictable income from the tenant.",
+      "whatItMeans": "For the tenant, this means they must pay a specific amount on time every month, and for the landlord, it means they can expect an increase in rent when the agreement is renewed.",
+      "exampleScenario": "If the tenant moves out after 6 months, they will have paid Rs. 45,000 for 5 months, but still owe Rs. 49,500 (10% of Rs. 45,000) for the remaining month.",
+      "potentialRisk": "The main risk is that if the tenant fails to pay the rent on time or in full, they may face late payment fees or even eviction.",
+      "negotiationSuggestion": "They could ask to review the rent increase percentage before renewal to ensure it's reasonable and reflects the current market conditions.",
+      "ifIgnored": "If overlooked, the tenant may be subject to penalties or other consequences for non-payment of rent.",
+      "relatedClauseIds": [
+        "c_6d58666671",
+        "c_f4fe126906",
+        "c_860a4a8353",
+        "c_046d1cfb0d",
+        "c_6fb7c22227"
+      ],
+      "riskLevel": "standard",
+      "confidence": 0.98,
+      "source": "hybrid"
+    },
+    {
+      "id": "c_860a4a8353",
+      "category": "Payment",
+      "title": "4. SECURITY DEPOSIT",
+      "originalText": "The Tenant shall pay an interest-free refundable security deposit of Rs. 2,70,000 (equivalent to six months rent) at the time of signing. The deposit shall be refunded within sixty (60) days of vacating the Premises, after deducting any dues, damages, or unpaid rent. In the event the Tenant vacates before the lock-in period, the deposit shall be forfeited.",
+      "plainExplanation": "This clause requires the tenant to pay a security deposit equal to six months' rent upfront. The deposit will be refunded within sixty days of moving out, minus any outstanding rent or damages.",
+      "whyExists": "This kind of clause exists to protect the landlord from potential damage or unpaid rent when the tenant moves out.",
+      "whatItMeans": "For the tenant, this means they need to pay a significant amount upfront. For the landlord, it ensures they can cover any costs associated with the property after the tenant leaves.",
+      "exampleScenario": "If you sign a one-year lease and move out six months later, you'll get your deposit back minus any rent you didn't pay.",
+      "potentialRisk": "The main risk is that if you leave before the agreed-upon time, you might lose your entire deposit.",
+      "negotiationSuggestion": "You could ask to reduce the amount of the security deposit or negotiate a longer refund period.",
+      "ifIgnored": "If overlooked, you might be surprised by how this part of the agreement plays out later.",
+      "relatedClauseIds": [
+        "c_6d58666671",
+        "c_f4fe126906",
+        "c_0d28829ec8",
+        "c_046d1cfb0d",
+        "c_6fb7c22227"
+      ],
+      "riskLevel": "review",
+      "confidence": 0.98,
+      "source": "hybrid"
+    },
+    {
+      "id": "c_f9d0410ae5",
+      "category": "Miscellaneous",
+      "title": "5. MAINTENANCE AND REPAIRS",
+      "originalText": "The Tenant shall be responsible for day-to-day maintenance and minor repairs up to Rs. 2,000 per instance. Major structural repairs shall be the responsibility of the Landlord. Monthly society maintenance charges shall be borne by the Tenant.",
+      "plainExplanation": "This clause divides maintenance responsibilities between the Tenant and the Landlord. The Tenant is responsible for minor repairs up to a certain amount, while major structural repairs are handled by the Landlord. This helps prevent disputes over who pays for what.",
+      "whyExists": "This type of clause exists to clarify and manage maintenance costs and responsibilities in a rental agreement.",
+      "whatItMeans": "For the Tenant, this means they'll be responsible for fixing small issues like leaky faucets or broken light fixtures, but not major repairs like roof leaks or structural damage. For the Landlord, it means they're responsible for handling more significant maintenance tasks.",
+      "exampleScenario": "If the Tenant notices a leak in the kitchen sink and wants to fix it themselves, they can do so up to Rs. 2,000. However, if the Tenant discovers a hole in the wall that needs to be repaired, they should contact the Landlord for assistance.",
+      "potentialRisk": "The main risk is that either party might not fulfill their maintenance responsibilities, leading to disputes or additional costs.",
+      "negotiationSuggestion": "They could ask to review and agree on a more detailed list of minor repairs to avoid any confusion.",
+      "ifIgnored": "If overlooked, this clause might lead to disagreements over who pays for maintenance tasks, potentially resulting in additional costs or even eviction.",
+      "relatedClauseIds": [],
+      "riskLevel": "standard",
+      "confidence": 0.45,
+      "source": "hybrid"
+    },
+    {
+      "id": "c_c94c8daa3b",
+      "category": "Assignment",
+      "title": "6. USE OF PREMISES",
+      "originalText": "The Premises shall be used solely for residential purposes. The Tenant shall not sublet, assign, or part with possession of the Premises without the prior written consent of the Landlord.",
+      "plainExplanation": "This clause ensures that the rental property is used only for residential purposes and allows the landlord to approve any subletting, assignment, or transfer of possession. This helps maintain control over the property and prevents unauthorized use. It also gives the landlord a say in who can take over the lease.",
+      "whyExists": "This type of clause exists to protect the landlord's interests and ensure they can manage the property as intended.",
+      "whatItMeans": "For you, this means that if you want to rent out your place or pass on the lease to someone else, you'll need to get permission from the landlord first.",
+      "exampleScenario": "If you're planning to move abroad for a year and can't take the property with you, you might ask the landlord if they'd be willing to let you assign the lease to a trusted friend or family member.",
+      "potentialRisk": "",
+      "negotiationSuggestion": "You could ask the landlord about their specific requirements or any conditions they might have for approving subletting or assignment.",
+      "ifIgnored": "If overlooked, you might be surprised by how this part of the agreement plays out later.",
+      "relatedClauseIds": [],
+      "riskLevel": "standard",
+      "confidence": 0.67,
+      "source": "hybrid"
+    },
+    {
+      "id": "c_046d1cfb0d",
+      "category": "Payment",
+      "title": "7. NOTICE AND TERMINATION",
+      "originalText": "After the lock-in period, either party may terminate this Agreement by giving two (2) months prior written notice. The Landlord may terminate this Agreement immediately and re-enter the Premises if rent remains unpaid for more than fifteen (15) days.",
+      "plainExplanation": "This clause explains how the rental agreement can be terminated. The landlord can end the agreement immediately if rent is unpaid, while the tenant needs to give two months' notice after the lock-in period.",
+      "whyExists": "This type of clause exists to protect both parties from unexpected situations and ensure a smooth transition.",
+      "whatItMeans": "For the reader, it means that if they're a tenant, they need to pay rent on time and provide two months' notice before moving out. If they don't, the landlord can end the agreement immediately.",
+      "exampleScenario": "If the tenant misses three payments in a row, the landlord might terminate the agreement and re-enter the premises.",
+      "potentialRisk": "The main risk is that if rent is unpaid for more than fifteen days, the landlord can take control of the property.",
+      "negotiationSuggestion": "They could ask to negotiate a longer notice period or a payment plan to avoid early termination.",
+      "ifIgnored": "If overlooked, it might lead to disputes and difficulties in finding a new tenant.",
+      "relatedClauseIds": [
+        "c_6d58666671",
+        "c_f4fe126906",
+        "c_0d28829ec8",
+        "c_860a4a8353",
+        "c_6fb7c22227"
+      ],
+      "riskLevel": "review",
+      "confidence": 0.85,
+      "source": "hybrid"
+    },
+    {
+      "id": "c_6fb7c22227",
+      "category": "Payment",
+      "title": "8. LATE PAYMENT PENALTY",
+      "originalText": "In case of delay in payment of rent beyond the due date, the Tenant shall pay a late fee of Rs. 500 per day until the outstanding rent is cleared.",
+      "plainExplanation": "This clause states that if rent is not paid on time, the landlord can charge a late fee of Rs. 500 per day until the rent is paid.",
+      "whyExists": "This kind of clause exists to help landlords recover lost income when tenants are late with payments.",
+      "whatItMeans": "For the tenant, this means they will be charged an additional amount if they miss their payment deadline.",
+      "exampleScenario": "If a tenant's rent is due on the 1st of the month but they don't pay until the 5th, they would be charged Rs. 500 for the first four days (Rs. 500 x 4 = Rs. 2000) plus the original rent.",
+      "potentialRisk": "The main thing to be aware of is that this clause can lead to additional financial stress for tenants who are already struggling to pay their rent.",
+      "negotiationSuggestion": "You could ask your landlord if there's any flexibility in the late fee amount or if they would consider waiving it during difficult times.",
+      "ifIgnored": "If overlooked, you might be surprised by how this part of the agreement plays out later.",
+      "relatedClauseIds": [
+        "c_6d58666671",
+        "c_f4fe126906",
+        "c_0d28829ec8",
+        "c_860a4a8353",
+        "c_046d1cfb0d"
+      ],
+      "riskLevel": "review",
+      "confidence": 0.98,
+      "source": "hybrid"
+    },
+    {
+      "id": "c_b555121e61",
+      "category": "Jurisdiction",
+      "title": "9. GOVERNING LAW",
+      "originalText": "This Agreement shall be governed by the laws of India, and the courts at Mumbai shall have jurisdiction.",
+      "plainExplanation": "This clause states that the Rental Agreement will be governed by Indian law and that any disputes will be resolved in courts located in Mumbai.",
+      "whyExists": "This type of clause is common to ensure that both parties understand which laws apply to the agreement and where they can resolve any disagreements.",
+      "whatItMeans": "For you as a tenant, it means that if there's a dispute about the terms of the rental or any issues with the property, you'll need to take the landlord to court in Mumbai.",
+      "exampleScenario": "If you're unhappy with the condition of the property and want to terminate the lease early, this clause would mean that you'd need to go to court in Mumbai to resolve the issue.",
+      "potentialRisk": "The main thing to be aware of is that if you don't understand Indian law or the courts' jurisdiction, it could lead to misunderstandings or delays in resolving disputes.",
+      "negotiationSuggestion": "You could ask your landlord to provide more information about the court process and what to expect if a dispute arises.",
+      "ifIgnored": "If overlooked, you might miss out on important rights or protections under Indian law.",
+      "relatedClauseIds": [],
+      "riskLevel": "standard",
+      "confidence": 0.98,
+      "source": "hybrid"
+    },
+    {
+      "id": "c_5a7dbee833",
+      "category": "Renewal",
+      "title": "10. RENEWAL",
+      "originalText": "This Agreement may be renewed for a further term by mutual consent of both parties on revised terms.\n\nIN WITNESS WHEREOF, the parties have signed this Agreement on the date mentioned above.\n\nLandlord                                Tenant\n_______________________                 _______________________\nAnita Sharma                            Karan Patel",
+      "plainExplanation": "This clause allows the landlord and tenant to agree on new terms for a longer period of time, as long as both parties are in agreement. It's like renewing a contract, but with changes that work for everyone.",
+      "whyExists": "This kind of clause exists because it helps prevent disputes when the original agreement is about to expire.",
+      "whatItMeans": "For the tenant, this means they can ask the landlord if they want to extend their tenancy and negotiate new terms. For the landlord, it's an opportunity to discuss changes with the tenant before the current agreement ends.",
+      "exampleScenario": "Imagine you're a tenant who wants to stay in your apartment for another year. You could ask the landlord if they'd be willing to renew the lease on better terms.",
+      "potentialRisk": "",
+      "negotiationSuggestion": "You could ask the landlord if there's flexibility in the renewal terms, such as rent increases or changes to the length of the tenancy.",
+      "ifIgnored": "If overlooked, you might be surprised by how this part of the agreement plays out later.",
+      "relatedClauseIds": [
+        "c_f7ea842070"
+      ],
+      "riskLevel": "standard",
+      "confidence": 0.85,
+      "source": "hybrid"
+    }
+  ],
+  "risks": [
+    {
+      "id": "r_42fa0dec85",
+      "title": "Penalty or late charge",
+      "severity": "review",
+      "category": "Penalty",
+      "plainEnglish": "This clause explains what happens to the security deposit if the Tenant leaves before the agreed-upon lock-in period.",
+      "whyItMatters": "The Tenant needs to understand that leaving early might result in losing their deposit.",
+      "example": "If the Tenant pays a Rs. 2,70,000 security deposit and vacates the premises within 60 days of signing, they can get it back. But if they leave before the lock-in period ends, the deposit will be forfeited.",
+      "negotiationIdea": "The Tenant could discuss with the Landlord what specific circumstances would lead to forfeiture of the deposit, such as notice periods or rent payments.",
+      "saferWording": "Instead of 'forfeited', the clause could say 'not refundable' to make it clearer that leaving early means losing the deposit.",
+      "clauseId": "c_860a4a8353"
+    },
+    {
+      "id": "r_d090367697",
+      "title": "Termination may be one-sided",
+      "severity": "review",
+      "category": "Termination",
+      "plainEnglish": "This clause means that either the landlord or tenant can end the rental agreement, but it's not a mutual decision. The landlord can terminate the agreement immediately if rent is unpaid for more than 15 days, while the tenant needs to give 2 months' written notice after the lock-in period.",
+      "whyItMatters": "This clause highlights the difference in how each party can end the rental agreement, which might be worth considering when reviewing the contract.",
+      "example": "The landlord can evict the tenant if rent is unpaid for more than 15 days, but the tenant needs to give notice before that happens.",
+      "negotiationIdea": "Discussing the balance between the landlord's right to terminate due to non-payment and the tenant's need for notice could be a useful conversation point.",
+      "saferWording": "A revised clause might say: 'Either party may terminate this Agreement, but if rent remains unpaid for more than fifteen (15) days, the Landlord may do so immediately, while the Tenant must provide two (2) months prior written notice after the lock-in period.'",
+      "clauseId": "c_046d1cfb0d"
+    },
+    {
+      "id": "r_7ee7e31905",
+      "title": "Penalty or late charge",
+      "severity": "review",
+      "category": "Penalty",
+      "plainEnglish": "This clause states that if the rent is not paid on time, the Tenant must pay an additional Rs. 500 per day until the outstanding amount is settled.",
+      "whyItMatters": "It's worth noting because it outlines a specific consequence for late payment and provides a clear amount to be charged.",
+      "example": "If the rent is due on the 1st of the month, but isn't paid until the 5th, the Tenant would need to pay an extra Rs. 500 (4 days x Rs. 500) by the 6th.",
+      "negotiationIdea": "Discuss with the landlord or property manager about potential alternatives to this penalty, such as a one-time late fee or a payment plan.",
+      "saferWording": "Instead of 'late fee', consider using 'overdue payment' or 'unpaid rent' to make the language more neutral and less punitive.",
+      "clauseId": "c_6fb7c22227"
+    }
+  ],
+  "money": [
+    {
+      "type": "Rent",
+      "amount": "45,000",
+      "currency": "INR",
+      "frequency": "per month",
+      "clauseRef": "c_0d28829ec8",
+      "id": "m_427da01b7e",
+      "riskLevel": "standard",
+      "plainEnglish": "This is the amount of rent you will pay each month as per the rental agreement."
+    },
+    {
+      "type": "Deposit",
+      "amount": "2,70,000",
+      "currency": "INR",
+      "frequency": "",
+      "clauseRef": "c_860a4a8353",
+      "id": "m_58a9f34038",
+      "riskLevel": "review",
+      "plainEnglish": "The term 'TERM' refers to a deposit amount of ₹2,70,000 that will be refunded at the end of the rental period."
+    },
+    {
+      "type": "Amount",
+      "amount": "2,000",
+      "currency": "INR",
+      "frequency": "",
+      "clauseRef": "c_f9d0410ae5",
+      "id": "m_8994797030",
+      "riskLevel": "standard",
+      "plainEnglish": "The term refers to a fixed amount of money that will be paid periodically, in this case 2,000 INR, as part of the rental agreement."
+    },
+    {
+      "type": "Rent",
+      "amount": "500",
+      "currency": "INR",
+      "frequency": "per day",
+      "clauseRef": "c_6fb7c22227",
+      "id": "m_83e7365682",
+      "riskLevel": "review",
+      "plainEnglish": "This means you will pay ₹500 every day as rent."
+    }
+  ],
+  "deadlines": [
+    {
+      "type": "Duration",
+      "label": "eleven (11) months",
+      "when": "eleven (11) months",
+      "clauseRef": "c_f7ea842070",
+      "id": "d_2cb53d0f5b",
+      "plainEnglish": "The Rental Agreement has an 11-month term."
+    },
+    {
+      "type": "Expiry",
+      "label": "six (6) months",
+      "when": "six (6) months",
+      "clauseRef": "c_f7ea842070",
+      "id": "d_40163906b9",
+      "plainEnglish": "The rental agreement expires after six months."
+    },
+    {
+      "type": "Duration",
+      "label": "six months",
+      "when": "six months",
+      "clauseRef": "c_860a4a8353",
+      "id": "d_c540c542ac",
+      "plainEnglish": "The rental agreement is for a period of six months."
+    },
+    {
+      "type": "Duration",
+      "label": "sixty (60) days",
+      "when": "sixty (60) days",
+      "clauseRef": "c_860a4a8353",
+      "id": "d_5c6bd99575",
+      "plainEnglish": "The rental agreement has a term of sixty (60) days."
+    },
+    {
+      "type": "Notice Period",
+      "label": "two (2) months",
+      "when": "two (2) months",
+      "clauseRef": "c_046d1cfb0d",
+      "id": "d_453753d4de",
+      "plainEnglish": "The rental agreement requires a two-month notice period before terminating the tenancy."
+    },
+    {
+      "type": "Duration",
+      "label": "fifteen (15) days",
+      "when": "fifteen (15) days",
+      "clauseRef": "c_046d1cfb0d",
+      "id": "d_8b31bd42c2",
+      "plainEnglish": "The rental agreement has a term of fifteen (15) days."
+    }
+  ],
+  "missingClauses": [
+    {
+      "category": "Deposit",
+      "label": "Security Deposit",
+      "whyExpected": "States the deposit amount and how it is returned."
+    },
+    {
+      "category": "Termination",
+      "label": "Termination / Vacating",
+      "whyExpected": "How the tenancy can be ended by either side."
+    },
+    {
+      "category": "Notice Period",
+      "label": "Notice Period",
+      "whyExpected": "How much notice is needed before moving out."
+    },
+    {
+      "category": "Maintenance",
+      "label": "Maintenance / Repairs",
+      "whyExpected": "Who is responsible for upkeep and repairs."
+    }
+  ],
+  "thingsWorthDiscussing": [
+    "Could we discuss the rent increase clause and how it affects the Tenant?",
+    "How does the late payment penalty of Rs. 500 per day work?",
+    "Is there flexibility in the lock-in period, or are there any penalties for early termination?",
+    "Can we clarify what constitutes 'major structural repairs' and who is responsible for them?",
+    "Are there any provisions for dispute resolution or mediation if issues arise during the tenancy?"
+  ],
+  "thingsToNotice": [
+    "This clause explains what happens to the security deposit if the Tenant leaves before the agreed-upon lock-in period.",
+    "This clause means that either the landlord or tenant can end the rental agreement, but it's not a mutual decision. The landlord can terminate the agreement immediately if rent is unpaid for more than 15 days, while the tenant needs to give 2 months' written notice after the lock-in period.",
+    "This clause states that if the rent is not paid on time, the Tenant must pay an additional Rs. 500 per day until the outstanding amount is settled."
+  ],
+  "disclaimer": "ThatContract is not a lawyer and does not provide legal advice. This is an automated, plain-English overview to help you understand your document. For decisions that matter, please consult a qualified legal professional."
+}

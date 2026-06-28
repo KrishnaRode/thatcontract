@@ -1,0 +1,18 @@
+{
+  "id": "deposit",
+  "category": "Deposit",
+  "keywords": ["security deposit", "deposit", "advance payment", "earnest money", "caution money", "refundable deposit"],
+  "regex": ["\\b(security\\s+)?deposit\\b", "\\bearnest\\s+money\\b", "\\bcaution\\s+money\\b"],
+  "baseRisk": "standard",
+  "risks": [
+    {
+      "id": "deposit_forfeit",
+      "title": "Deposit may be forfeited",
+      "severity": "review",
+      "regex": ["deposit[^.\\n]{0,60}\\b(forfeit|non[\\-\\s]?refundable|not\\s+be\\s+refunded|retain)\\b", "\\bforfeit[^.\\n]{0,30}deposit"],
+      "plainEnglish": "The deposit may be kept by the other party in some situations.",
+      "whyItMatters": "You may not get your deposit back if conditions are not met.",
+      "negotiationIdea": "You could ask for clear, fair conditions and a timeline for the deposit's return."
+    }
+  ]
+}

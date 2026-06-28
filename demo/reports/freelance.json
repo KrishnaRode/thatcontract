@@ -1,0 +1,370 @@
+{
+  "id": "demo_freelance",
+  "fileName": "freelance_agreement.txt",
+  "contractType": "Freelance Agreement",
+  "pageCount": 1,
+  "createdAt": "2026-06-27T05:12:55.147467+00:00",
+  "model": "llama3.2:3b",
+  "health": "attention",
+  "summary": "This Freelance Services Agreement outlines the terms between Pixelforge Studio and Ms. Sara Dsouza. The main services covered include designing and developing a marketing website within 45 days. Payment terms are as follows: $1,500 advance upon signing, with the balance due after delivery and acceptance. The Client accepts the work within 7 days of delivery or is considered accepted. Confidentiality and intellectual property rights are protected, while liability is limited to the total fees paid.",
+  "readingTimeMin": 2,
+  "counts": {
+    "clauses": 11,
+    "risks": 4,
+    "opportunities": 7,
+    "money": 3,
+    "deadlines": 5
+  },
+  "clauses": [
+    {
+      "id": "c_bb2e760e7b",
+      "category": "Miscellaneous",
+      "title": "FREELANCE SERVICES AGREEMENT",
+      "originalText": "This Freelance Services Agreement (\"Agreement\") is entered into on July 15, 2025, between Pixelforge Studio (\"Client\"), and Ms. Sara Dsouza, an independent contractor (\"Freelancer\").",
+      "plainExplanation": "This clause is a formal statement that outlines the agreement between the Client and Freelancer. It provides basic information about the parties involved, including their names and roles.",
+      "whyExists": "This type of clause exists to establish a clear record of the agreement and provide a foundation for the rest of the contract.",
+      "whatItMeans": "For the reader, this clause means that they are entering into an agreement with Pixelforge Studio and Ms. Sara Dsouza as their independent contractor.",
+      "exampleScenario": "If you were to sign this agreement, it would mean that you (as Freelancer) have agreed to work on a project for Pixelforge Studio.",
+      "potentialRisk": "",
+      "negotiationSuggestion": "You could ask if the terms of the agreement can be reviewed or modified before signing.",
+      "ifIgnored": "If overlooked, you might be surprised by how this part of the agreement plays out later.",
+      "relatedClauseIds": [
+        "c_d095bf5470",
+        "c_2ffd534726"
+      ],
+      "riskLevel": "standard",
+      "confidence": 0.45,
+      "source": "hybrid"
+    },
+    {
+      "id": "c_d095bf5470",
+      "category": "Miscellaneous",
+      "title": "1. SCOPE OF SERVICES AND DELIVERABLES",
+      "originalText": "The Freelancer agrees to design and develop a responsive marketing website for the Client, including up to five (5) page designs, mobile optimization, and basic SEO setup, as further described in the attached Statement of Work. The Freelancer shall deliver the completed work within forty-five (45) days of the Effective Date.",
+      "plainExplanation": "This clause explains the scope of work and timeline for a marketing website project. The freelancer will design and develop a responsive website with specific features, and deliver it within 45 days.",
+      "whyExists": "This type of clause exists to ensure both parties have clear expectations about what is included in the project and when it should be completed.",
+      "whatItMeans": "For the reader (the client), this means they can expect a fully functional website with specific features, and that the freelancer has a deadline to meet.",
+      "exampleScenario": "If you hire a freelancer to build your website, this clause would mean they will deliver a complete site with five page designs, mobile optimization, and basic SEO setup within 45 days of starting work.",
+      "potentialRisk": "The main risk is that the project timeline might be too tight, leading to delays or subpar work if the freelancer doesn't have enough time to complete it.",
+      "negotiationSuggestion": "You could ask the freelancer about their experience with similar projects and how they plan to manage the timeline to ensure everything gets done on time.",
+      "ifIgnored": "If overlooked, you might be surprised by how this part of the agreement plays out later.",
+      "relatedClauseIds": [
+        "c_bb2e760e7b",
+        "c_2ffd534726"
+      ],
+      "riskLevel": "standard",
+      "confidence": 0.45,
+      "source": "hybrid"
+    },
+    {
+      "id": "c_9a94b51a1b",
+      "category": "Payment",
+      "title": "2. PAYMENT TERMS",
+      "originalText": "The Client shall pay the Freelancer a total fee of $4,000 (USD Four Thousand), payable as follows: a non-refundable advance of $1,500 upon signing, and the balance of $2,500 upon delivery and acceptance of the work. Invoices shall be paid within fifteen (15) days. Late payments shall accrue interest at 2% per month.",
+      "plainExplanation": "This clause explains how the Client will pay the Freelancer. The Client pays a total of $4,000 upfront, with $1,500 due immediately and the remaining balance due after the work is delivered and accepted.",
+      "whyExists": "This kind of clause exists to ensure timely payment from the Client to the Freelancer, as well as to account for potential delays or late payments.",
+      "whatItMeans": "For the reader, this means that they should pay the Freelancer $1,500 right away and the rest after the work is done and agreed upon.",
+      "exampleScenario": "If you hire a freelancer to write an article, you'll need to pay them $1,500 when you sign the agreement and the remaining $2,500 once the article is delivered and you've accepted it.",
+      "potentialRisk": "Late payments could result in additional charges of 2% per month.",
+      "negotiationSuggestion": "You could ask if there's any flexibility in the payment schedule or if a payment plan can be arranged.",
+      "ifIgnored": "If overlooked, you might be surprised by how this part of the agreement plays out later.",
+      "relatedClauseIds": [
+        "c_3e129458ee"
+      ],
+      "riskLevel": "review",
+      "confidence": 0.98,
+      "source": "hybrid"
+    },
+    {
+      "id": "c_3e129458ee",
+      "category": "Payment",
+      "title": "3. ACCEPTANCE",
+      "originalText": "The Client shall have seven (7) days from delivery to review and request revisions. If no feedback is provided within this period, the deliverables shall be deemed accepted.",
+      "plainExplanation": "This clause sets a deadline for the Client to review and provide feedback on the deliverables. If no feedback is provided within this timeframe, it means the work will be considered complete and accepted.",
+      "whyExists": "This type of clause exists to ensure that both parties are clear about the expectations and deadlines for the project.",
+      "whatItMeans": "For the Client, this means they have a limited time to review the work and provide feedback. If they don't, it's assumed the work is acceptable.",
+      "exampleScenario": "Imagine you're hiring a writer to create a blog post. The clause would give you seven days to review the post and let the writer know if you need any changes.",
+      "potentialRisk": "The main risk here is that the Client might not be satisfied with the work, but they won't have time to provide feedback before it's considered complete.",
+      "negotiationSuggestion": "You could ask for an extension on the review period or more detailed guidelines on what kind of feedback you're looking for.",
+      "ifIgnored": "If overlooked, this clause might lead to misunderstandings or disputes down the line.",
+      "relatedClauseIds": [
+        "c_9a94b51a1b"
+      ],
+      "riskLevel": "standard",
+      "confidence": 0.67,
+      "source": "hybrid"
+    },
+    {
+      "id": "c_fc26fcd85f",
+      "category": "Intellectual Property",
+      "title": "4. INTELLECTUAL PROPERTY",
+      "originalText": "Upon receipt of full payment, all intellectual property rights in the final deliverables shall transfer to and vest in the Client. The Freelancer retains ownership of any pre-existing tools, libraries, and frameworks used to create the deliverables and grants the Client a license to use them as part of the work.",
+      "plainExplanation": "This clause means that when the client pays the freelancer in full, the freelancer gives up their ownership of any ideas or concepts created during the project. The freelancer still owns any tools or software they used to create the work, but the client gets permission to use those tools.",
+      "whyExists": "This kind of clause exists to protect both parties - the freelancer wants to make sure they get paid and can move on to other projects, while the client wants to ensure they own the intellectual property created during the project.",
+      "whatItMeans": "For you as a client, this means that once you pay the freelancer in full, you'll have control over any ideas or concepts they developed for your project. For the freelancer, it means they can use their existing tools and software without worrying about losing ownership of them.",
+      "exampleScenario": "Imagine you hire a writer to create content for your website. After paying them in full, you own the words and ideas they wrote.",
+      "potentialRisk": "If you don't pay the freelancer in full, they might not give up their intellectual property rights, which could lead to disputes over ownership.",
+      "negotiationSuggestion": "You could ask if there's a way to include more specific language about what tools or software are included in the project scope.",
+      "ifIgnored": "If you ignore this clause, you might not get clear ownership of the intellectual property created during the project, which could lead to confusion down the line.",
+      "relatedClauseIds": [],
+      "riskLevel": "standard",
+      "confidence": 0.97,
+      "source": "hybrid"
+    },
+    {
+      "id": "c_a7e3faf152",
+      "category": "Confidentiality",
+      "title": "5. CONFIDENTIALITY",
+      "originalText": "The Freelancer shall keep confidential all non-public information of the Client received during the engagement and shall not disclose it to any third party.",
+      "plainExplanation": "This clause means the freelancer promises not to share any confidential information they get from the client during their work. This is so the client can trust that their secrets are safe.",
+      "whyExists": "This kind of clause exists because clients often have sensitive or proprietary information they don't want others to know about.",
+      "whatItMeans": "For you as a freelancer, it means you need to be careful about what you share with others when working with the client.",
+      "exampleScenario": "Imagine you're doing market research for a new product and discover that a competitor is planning to launch a similar product. You could ask the client if they want you to keep this information confidential.",
+      "potentialRisk": "If you don't follow this clause, the client might feel their trust was broken and not work with you again.",
+      "negotiationSuggestion": "You could ask the client what specific information they consider confidential and how long it needs to be kept secret.",
+      "ifIgnored": "If overlooked, you might be surprised by how this part of the agreement plays out later.",
+      "relatedClauseIds": [],
+      "riskLevel": "standard",
+      "confidence": 0.98,
+      "source": "hybrid"
+    },
+    {
+      "id": "c_2ffd534726",
+      "category": "Miscellaneous",
+      "title": "6. INDEPENDENT CONTRACTOR",
+      "originalText": "The Freelancer is an independent contractor and not an employee of the Client. The Freelancer is responsible for her own taxes and shall not be entitled to any employee benefits.",
+      "plainExplanation": "This clause clarifies that the freelancer is not an employee, but rather an independent contractor. This means the freelancer is responsible for their own taxes and won't be eligible for benefits like health insurance or paid time off.",
+      "whyExists": "This kind of clause exists to protect both parties from misunderstandings about employment status and benefits.",
+      "whatItMeans": "For you, as a freelancer, it means you're in charge of your own tax obligations and won't have access to employee benefits.",
+      "exampleScenario": "Imagine you're working on a project for a client, and they offer you health insurance. But this clause says you can't rely on that because you're an independent contractor.",
+      "potentialRisk": "If you don't understand your tax obligations as an independent contractor, you might miss out on important deductions or face penalties.",
+      "negotiationSuggestion": "You could ask the client to provide more information about their benefits package and how it applies to freelancers like you.",
+      "ifIgnored": "If overlooked, you might be surprised by how this part of the agreement plays out later.",
+      "relatedClauseIds": [
+        "c_bb2e760e7b",
+        "c_d095bf5470"
+      ],
+      "riskLevel": "standard",
+      "confidence": 0.45,
+      "source": "hybrid"
+    },
+    {
+      "id": "c_b2928ea46d",
+      "category": "Refund",
+      "title": "7. TERMINATION",
+      "originalText": "Either party may terminate this Agreement by giving fourteen (14) days written notice. Upon termination, the Client shall pay for all work satisfactorily completed up to the date of termination. The advance payment shall remain non-refundable.",
+      "plainExplanation": "This clause states that either party can end the agreement by giving 14 days' written notice. If one party ends the agreement, the other party must be paid for all work completed up to that point. The advance payment made by the client is not refundable.",
+      "whyExists": "This type of clause exists to protect both parties from unexpected changes or cancellations, ensuring they are fairly compensated for their work.",
+      "whatItMeans": "For the reader, this means that if you're a freelancer and your client wants to end the agreement, you'll still get paid for all the work you've done up until that point.",
+      "exampleScenario": "Imagine you're working on a project with a client, and they decide they don't want to continue. You could ask them why they're ending the agreement so you can understand their perspective.",
+      "potentialRisk": "Some payments appear to be non-refundable.",
+      "negotiationSuggestion": "You could ask your client if there's anything specific that would change their mind about continuing the project.",
+      "ifIgnored": "If overlooked, you might be surprised by how this part of the agreement plays out later.",
+      "relatedClauseIds": [],
+      "riskLevel": "review",
+      "confidence": 0.98,
+      "source": "hybrid"
+    },
+    {
+      "id": "c_a3299ba1d2",
+      "category": "Liability",
+      "title": "8. LIABILITY",
+      "originalText": "In no event shall the Freelancer's total liability under this Agreement exceed the total fees paid by the Client. The Freelancer shall not be liable for any indirect or consequential damages.",
+      "plainExplanation": "This clause limits the Freelancer's liability to the total fees paid by the Client. It means that if something goes wrong, the Freelancer won't be responsible for more than what they've been paid. This can help prevent the Freelancer from being sued for more money than they actually earned.",
+      "whyExists": "This kind of clause exists because it helps protect both parties in a freelance agreement. It prevents the Client from taking advantage of the Freelancer by suing them for more money than they're owed.",
+      "whatItMeans": "For the reader, this means that if you hire a freelancer and something goes wrong, their liability is capped at what you paid them. This can help prevent disputes and make it easier to resolve issues.",
+      "exampleScenario": "If you hire a writer for $1,000 and they write a piece that's not up to par, the clause would limit your liability to $1,000. You wouldn't be able to sue them for more than what you paid them.",
+      "potentialRisk": "The main thing to be aware of is that this clause might not cover all types of damages, such as harm to your business's reputation or loss of data.",
+      "negotiationSuggestion": "You could ask the Freelancer if they'd be willing to provide additional assurances or warranties beyond what's outlined in the agreement.",
+      "ifIgnored": "If overlooked, you might be surprised by how this part of the agreement plays out later.",
+      "relatedClauseIds": [],
+      "riskLevel": "standard",
+      "confidence": 0.98,
+      "source": "hybrid"
+    },
+    {
+      "id": "c_7554428263",
+      "category": "Warranty",
+      "title": "9. WARRANTY",
+      "originalText": "The Freelancer warrants that the deliverables will be free from material defects for a period of thirty (30) days after delivery and will correct any such defects at no additional cost. Beyond this period, the work is provided \"as is\" without warranty of any kind.",
+      "plainExplanation": "This clause means the freelancer promises their work is defect-free for a month after delivery. If there's a problem, they'll fix it without extra cost. After that, the work is given to you 'as is', with no guarantees.",
+      "whyExists": "This type of clause exists to protect both parties from defects in the work and to set clear expectations about what's included in the project.",
+      "whatItMeans": "For you, this means you can rely on the freelancer's work being generally sound for a month. If it has issues, they'll take care of them without charging more.",
+      "exampleScenario": "Imagine you hire a writer to create an article. This clause would mean the writer guarantees the article is error-free and corrects any mistakes within a month of delivery.",
+      "potentialRisk": "The main risk here is that if there's a problem with the work, you might not get it fixed or resolved in time.",
+      "negotiationSuggestion": "You could ask for a longer warranty period or more detailed expectations on what kind of defects are covered.",
+      "ifIgnored": "If overlooked, you might be surprised by how this part of the agreement plays out later.",
+      "relatedClauseIds": [],
+      "riskLevel": "review",
+      "confidence": 0.98,
+      "source": "hybrid"
+    },
+    {
+      "id": "c_dcc733fdbb",
+      "category": "Arbitration",
+      "title": "10. GOVERNING LAW",
+      "originalText": "This Agreement shall be governed by the laws of India, and any disputes shall be resolved through binding arbitration in Goa in accordance with the Arbitration and Conciliation Act, 1996.\n\nIN WITNESS WHEREOF, the parties have executed this Agreement as of the date first written above.\n\nPixelforge Studio                        Freelancer\n_______________________                  _______________________\nAuthorized Signatory                     Sara Dsouza",
+      "plainExplanation": "This clause states that any disputes arising from this agreement will be resolved through arbitration, rather than going to court. Arbitration is a process where a neutral third-party makes a binding decision. The agreement specifies that the laws of India and the Arbitration and Conciliation Act, 1996 (which governs arbitration in India) will apply.",
+      "whyExists": "This kind of clause exists to provide an alternative dispute resolution mechanism for parties who prefer not to engage in lengthy and costly court battles.",
+      "whatItMeans": "For the reader, this means that if there's a disagreement about the terms of the agreement or any other issue related to it, the parties will need to go through an arbitration process instead of taking their case to court.",
+      "exampleScenario": "Imagine Sara Dsouza and Pixelforge Studio have a disagreement about the scope of work for her freelance project. Instead of going to court, they would need to go through an arbitration process in Goa to resolve the issue.",
+      "potentialRisk": "The main thing to be aware of is that arbitration can be time-consuming and may not provide the same level of transparency as a court trial.",
+      "negotiationSuggestion": "They could ask for clarification on what kind of arbitration process will be used, how long it's expected to take, and what the costs will be.",
+      "ifIgnored": "If overlooked, you might be surprised by how this part of the agreement plays out later.",
+      "relatedClauseIds": [],
+      "riskLevel": "review",
+      "confidence": 0.98,
+      "source": "hybrid"
+    }
+  ],
+  "risks": [
+    {
+      "id": "r_6a5b99d72d",
+      "title": "Payments are non-refundable",
+      "severity": "review",
+      "category": "Refund",
+      "plainEnglish": "The Client agrees not to get their money back if they don't pay on time.",
+      "whyItMatters": "This clause is important because it sets clear expectations for when payments are due and what happens if those deadlines aren't met.",
+      "example": "If the Freelancer delivers work, but the Client doesn't pay within 15 days, the Client won't get a refund of their $1,500 advance.",
+      "negotiationIdea": "Discuss how this clause might impact the payment schedule and what alternatives could be explored if late payments are expected.",
+      "saferWording": "The Freelancer shall receive full payment upon delivery and acceptance of work, with a non-refundable advance of $1,500 upon signing.",
+      "clauseId": "c_9a94b51a1b"
+    },
+    {
+      "id": "r_c468558828",
+      "title": "Payments are non-refundable",
+      "severity": "review",
+      "category": "Refund",
+      "plainEnglish": "This means that if you cancel the agreement, you still have to pay for all the work that was done up until the cancellation date.",
+      "whyItMatters": "It's worth noting because it can affect how much you'll be charged if you decide to end the project early.",
+      "example": "If you hire a freelancer and then cancel the project, they might still expect payment for all the work they've done so far.",
+      "negotiationIdea": "You could discuss with the other party whether this clause is reasonable and see if there's room for compromise on the advance payment.",
+      "saferWording": "Instead of saying 'non-refundable', you might say 'partially refundable' to give yourself more flexibility in case of cancellations.",
+      "clauseId": "c_b2928ea46d"
+    },
+    {
+      "id": "r_1ed5395857",
+      "title": "Provided 'as is' with no warranty",
+      "severity": "review",
+      "category": "Warranty",
+      "plainEnglish": "The Freelancer promises that the work will be defect-free for a short time (30 days) after it's delivered. If there are any issues, they'll fix them without extra cost. After that, the work is given to you without any guarantees.",
+      "whyItMatters": "This clause means the Freelancer isn't making promises about the quality of their work beyond a certain point in time.",
+      "example": "If the Freelancer delivers a report with typos, they'll fix them within 30 days. After that, it's up to you to check for errors.",
+      "negotiationIdea": "You could discuss with the Freelancer what kind of guarantees or support you'd like to have after the initial 30-day period.",
+      "saferWording": "Instead of 'provided as is', they could say 'we'll do our best to fix any issues that come up'.",
+      "clauseId": "c_7554428263"
+    },
+    {
+      "id": "r_3d6066a6ef",
+      "title": "Mandatory arbitration",
+      "severity": "review",
+      "category": "Arbitration",
+      "plainEnglish": "This clause says that if there's a disagreement between the parties, they will go to arbitration in Goa, following the rules set by the Arbitration and Conciliation Act.",
+      "whyItMatters": "It's worth noting because it means that any disputes will be resolved through a neutral third-party decision, rather than going to court.",
+      "example": "If Pixelforge Studio and Sara Dsouza have a disagreement about the terms of their freelance work, they would go to arbitration in Goa to resolve it.",
+      "negotiationIdea": "You could discuss with Pixelforge Studio whether they're comfortable with arbitration as a way to resolve disputes, and if there are any specific concerns or preferences Sara Dsouza has about this process.",
+      "saferWording": "Instead of 'binding', the clause could say 'voluntary' to make it clearer that both parties can choose to participate in arbitration if they want to.",
+      "clauseId": "c_dcc733fdbb"
+    }
+  ],
+  "money": [
+    {
+      "type": "Fee",
+      "amount": "4,000",
+      "currency": "USD",
+      "frequency": "",
+      "clauseRef": "c_9a94b51a1b",
+      "id": "m_f5790c9b64",
+      "riskLevel": "review",
+      "plainEnglish": "This means that you will pay a one-time fee of $4,000 in USD."
+    },
+    {
+      "type": "Advance",
+      "amount": "1,500",
+      "currency": "USD",
+      "frequency": "",
+      "clauseRef": "c_9a94b51a1b",
+      "id": "m_db7f13225a",
+      "riskLevel": "review",
+      "plainEnglish": "This means that you will receive an advance payment of $1,500 from the client."
+    },
+    {
+      "type": "Advance",
+      "amount": "2,500",
+      "currency": "USD",
+      "frequency": "",
+      "clauseRef": "c_9a94b51a1b",
+      "id": "m_ea6954bd25",
+      "riskLevel": "review",
+      "plainEnglish": "This means that you will receive an advance payment of $2,500 from the client."
+    }
+  ],
+  "deadlines": [
+    {
+      "type": "Duration",
+      "label": "forty-five (45) days",
+      "when": "forty-five (45) days",
+      "clauseRef": "c_d095bf5470",
+      "id": "d_b592d83618",
+      "plainEnglish": "The Freelance Agreement has a term of 45 days."
+    },
+    {
+      "type": "Payment Due",
+      "label": "fifteen (15) days",
+      "when": "fifteen (15) days",
+      "clauseRef": "c_9a94b51a1b",
+      "id": "d_24600b376a",
+      "plainEnglish": "The agreement specifies that payments are due 15 days after the start of each term."
+    },
+    {
+      "type": "Delivery",
+      "label": "seven (7) days",
+      "when": "seven (7) days",
+      "clauseRef": "c_3e129458ee",
+      "id": "d_f0bd611e39",
+      "plainEnglish": "The Freelance Agreement has a delivery term of seven days."
+    },
+    {
+      "type": "Notice Period",
+      "label": "fourteen (14) days",
+      "when": "fourteen (14) days",
+      "clauseRef": "c_b2928ea46d",
+      "id": "d_b7ed45ef9a",
+      "plainEnglish": "The Freelance Agreement has a 14-day notice period, meaning either party can give 14 days' written notice before terminating the agreement."
+    },
+    {
+      "type": "Delivery",
+      "label": "thirty (30) days",
+      "when": "thirty (30) days",
+      "clauseRef": "c_7554428263",
+      "id": "d_44c77fde9e",
+      "plainEnglish": "The Freelance Agreement has a delivery term of thirty (30) days."
+    }
+  ],
+  "missingClauses": [
+    {
+      "category": "Deliverables",
+      "label": "Scope / Deliverables",
+      "whyExpected": "What exactly is being delivered."
+    },
+    {
+      "category": "Termination",
+      "label": "Termination",
+      "whyExpected": "How either side can end the engagement."
+    }
+  ],
+  "thingsWorthDiscussing": [
+    "Consider adding a clause for partial payment in case of project cancellation",
+    "Clarify what constitutes 'material defects' under the warranty",
+    "Provide more details on how arbitration will be conducted",
+    "Specify the process for requesting revisions and feedback",
+    "Include a clause for protecting the Freelancer's intellectual property rights beyond the scope of work"
+  ],
+  "thingsToNotice": [
+    "The Client agrees not to get their money back if they don't pay on time.",
+    "This means that if you cancel the agreement, you still have to pay for all the work that was done up until the cancellation date.",
+    "The Freelancer promises that the work will be defect-free for a short time (30 days) after it's delivered. If there are any issues, they'll fix them without extra cost. After that, the work is given to you without any guarantees.",
+    "This clause says that if there's a disagreement between the parties, they will go to arbitration in Goa, following the rules set by the Arbitration and Conciliation Act."
+  ],
+  "disclaimer": "ThatContract is not a lawyer and does not provide legal advice. This is an automated, plain-English overview to help you understand your document. For decisions that matter, please consult a qualified legal professional."
+}
